@@ -1,0 +1,49 @@
+id = "cc-229d-nfc-shell"
+type = "CC-229D"
+name = "Nokia NFC Shell"
+fits = ["rh-37"]
+fcc_id = "PYAR2"
+functions = ["an RFID/NFC reader-writer at 13.56 MHz (reading range 0-5 cm)", "MIFARE Standard and Standard 4k tags (four in the box)"]
+installs = ["cover-browser", "service-discovery"]
+evidence = """
+[W] FCC ID PYAR2 (IC 661V-R2), granted 2005-04-19: the label reads "TYPE: CC-229D"; the test report \
+names it a "CC-229D RFID cover for NOKIA mobile phone 3220", tested on a 3220 (RH-37). [W] The user guide 0903390 (for \
+the Nokia 3220, "only compatible with the Nokia 3220"): the shell stores Cover browser and Service Discovery; Cover \
+browser is installed on attach and downloads Service Discovery, which reads shortcuts from tags (a call, a URL, an SMS) \
+and writes them. It is the 3220's first NFC shell; it does not fit the 5140."""
+
+[[sources]]
+what = "the user guide 0903390 as filed with the FCC (PYAR2)"
+file = "PYAR2-Manual-533967.pdf"
+url = "https://fccid.io/PYAR2/User-Manual/Manual-533967.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 551335
+sha256 = "71e87495ae85a4c298a1d716d277a9f4b203e882a14e27c1ed4f9cfe11b7a8bf"
+
+[[sources]]
+what = "the label (PYAR2): the type CC-229D"
+file = "PYAR2-Label-533961.pdf"
+url = "https://fccid.io/PYAR2/Label/FCC-ID-label-533961.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 53127
+sha256 = "52245070ab345c6528d98c286f4c09eafd248a4ee1fa525da3a82cf17177f47a"
+
+[[sources]]
+what = "the test report (PYAR2): CC-229D, an RFID cover for the 3220 (RH-37)"
+file = "PYAR2-Test-report-533965.pdf"
+url = "https://fccid.io/PYAR2/Test-Report/Test-report-533965.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 778180
+sha256 = "a64360a6ebb245502d9e85498437442da00cff0fc4c0a86399525d67345c4399"
+
+[[sources]]
+what = "the internal photos (PYAR2)"
+file = "PYAR2-Internal-photos-533962.pdf"
+url = "https://fccid.io/PYAR2/Internal-Photos/Intrnal-photos-533962.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 63999
+sha256 = "16aeb32e9d45a1e9a3f203585e14c0b1c4b0712c5a21071ba7ef71810124ab71"

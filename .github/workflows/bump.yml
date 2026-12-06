@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: MPL-2.0
+# bump: a push to this repository's main asks ngfxe to take it -- ngfxe's own `bump` workflow checks this commit out,
+# regenerates and checks what ngfxe derives from it, and commits its submodule's pointer to ngfxe's main (dev then
+# deploys it; prod takes it at ngfxe's next release). This job builds nothing and checks nothing out: it holds the bump
+# App's key alone (Actions write on ngfxe alone, filed here as a secret), mints an hour's token of it, and
+# starts that workflow. Off until vars.NGFXE_ACTIONS is `on`.
+name: bump
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: bump
+  cancel-in-progress: false
+
+jobs:
+  ask:
+    if: vars.NGFXE_ACTIONS == 'on'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: the bump App's token, Actions write on ngfxe alone
+        id: app
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: ${{ vars.NGFXE_BUMP_CLIENT_ID }}
+          private-key: ${{ secrets.NGFXE_BUMP_APP_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ngfxe
+          permission-actions: write
+      - name: ngfxe's bump started for this commit
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          SATELLITE: ${{ github.event.repository.name }}
+          COMMIT: ${{ github.sha }}
+        run: gh workflow run bump.yml --repo "$GITHUB_REPOSITORY_OWNER/ngfxe" --ref main -f satellite="$SATELLITE" -f commit="$COMMIT"

@@ -1,0 +1,31 @@
+id = "cc-140d-fun-shell"
+type = "CC-140D"
+name = "Nokia Xpress-on Fun Shell"
+fits = ["rh-37"]
+fcc_id = "-"
+functions = ["twelve orange LEDs (590 nm, 45 mcd) on the back", "a dual-axis acceleration sensor", "its own memory (512 kB)"]
+installs = ["cover-browser", "wave-message", "airexpress", "swampracer"]
+evidence = """
+[W] the user guide 9233896 (for the Nokia 3220; its declaration names CC-140D): the shell installs Cover \
+browser in Applications > Collection on first attach, which installs Wave message (Collection) and the two games; the \
+games read the acceleration sensor (calibrated, a sensitivity). [W] Nokia's specifications page as archived \
+(web.archive.org 20050205031802, nokia.com/nokia/0,,58223,00.html): type CC-140D, 12 orange LEDs (590 nm, 45 mcd, \
+seen up to 6 m), memory 512 kB, one dual-axis acceleration sensor, powered from the phone. No FCC filing was found."""
+
+[[sources]]
+what = "the user guide 9233896, issue 2"
+file = "Nokia_Xpress-on_Fun_shell_UG_en.pdf"
+url = "http://nds1.nokia.com/phones/files/main_page/Nokia_Xpress-on_Fun_shell_UG_en.pdf"
+archived_url = "https://web.archive.org/web/20041126184843id_/http://nds1.nokia.com:80/phones/files/main_page/Nokia_Xpress-on_Fun_shell_UG_en.pdf"
+retrieved = "2026-10-20"
+size = 152018
+sha256 = "4159e77100e3f299867920f018a6ff8acf43079c73c56b0ddf121ff64e2d8e96"
+
+[[sources]]
+what = "the APAC user guide 9234345 (N3220_CC-140D)"
+file = "N3220_CC-140D_APAC_en.pdf"
+url = "http://nds2.webapps.microsoft.com/files/support/apac/phones/guides/N3220_CC-140D_APAC_en.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 701030
+sha256 = "b7f553ba54d7816c14ddbfe3860cc3295283f2a43f86dca772e1ed113e9384d8"

@@ -1,0 +1,21 @@
+id = "cc-70d-gps-shell"
+type = "CC-70D"
+name = "Nokia Xpress-on GPS shell"
+fits = ["npl-5"]
+fcc_id = "-"
+functions = ["a GPS receiver powered from the phone"]
+installs = ["cover-browser", "gps", "travel-guide"]
+evidence = """
+[W] The user guide 9231546 (for the Nokia 5140 phone): its declaration of conformity names the product \
+"CC70D" (written so, without the hyphen); the shell's GPS receiver installs Cover browser on attach, which installs \
+GPS and Travel guide in Applications > Collection. [W] The GPS application 1.0.28, found as Nokia's own download \
+(apps/gps/app.toml): it asks for javax.microedition.io.Connector.lcif. No FCC filing was found."""
+
+[[sources]]
+what = "the user guide 9231546"
+file = "Nokia_Xpress-on_GPS_shell_UG_en.pdf"
+url = "http://nds1.webapps.microsoft.com/phones/files/guides/Nokia_Xpress-on_GPS_shell_UG_en.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 296591
+sha256 = "9e33344f1a133d8d21961f4176516a3609d9d979062599a6640045ec0ff52c02"

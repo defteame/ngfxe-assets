@@ -1,0 +1,67 @@
+name = "GPS"
+slug = "gps"
+accessory = "cc-70d-gps-shell"
+role = "application"
+vendor = "Nokia"
+version = "1.0.28"
+retrieved = "2026-10-20"
+
+[source]
+url = "http://nds1.nokia.com/phones/files/software/GPS_Java_MIDlet_Nokia_Xpress_on_GPS_Shell2.zip"
+archived_url = "https://web.archive.org/web/20051126083659id_/http://nds1.nokia.com:80/phones/files/software/GPS_Java_MIDlet_Nokia_Xpress_on_GPS_Shell2.zip"
+how_found = "Nokia's own download for the Nokia Xpress-on GPS shell, found in the Wayback Machine's capture of nds1.nokia.com/phones/files/software/ (the capture's SHA-1 digest matches the bytes; the Microsoft mirror of that site answers 404). The zip (365396 bytes, SHA-256 b9c238b6e8b8ac9520098da2cb1981131afe560c748971f577fe3d6469f4bbd2) holds three language builds of one version, each a JAD and its JAR; its members are kept here byte for byte, the zip itself not."
+
+[[files]]
+name = "GPS_V1_0_28_en_en-US_es-ES_el-GR_de_da-DK_cs-CZ_ar.jad"
+kind = "jad"
+size = 2013
+sha256 = "15fe5daeeadea0c7db16c151ab473b05c538a08a72821c1de77349ff852b2991"
+jad_own = { "MIDlet-Jar-URL" = "GPS_V1_0_28_en_en-US_es-ES_el-GR_de_da-DK_cs-CZ_ar.jar", "MIDlet-Jar-Size" = "127953", "Nokia-Update" = "http://eu.travel.telmap.com/real_update/GPS/lang1/GPS.jad", "Nokia-Cover-URL" = "http://eu.travel.telmap.com/nokia/update", "MIDlet-Jar-RSA-SHA1" = "S+lzLUzY38XmScHXnysuOctX0fsF5X9UzVLVC/Vz2Wlk8o9dRNk+xNTGeWTpbXUFydnmZ5lHB79zA/eR0j2UwgWBO+RM9lKUtvawqK1BJrNSq9Q+UeOtLIHtuWAEkCsPz1IKxx0n0+bYYz1Vn5s+YOwrVdO3godlRgvfwckygY8=" }
+
+[[files]]
+name = "GPS_V1_0_28_en_en-US_es-ES_el-GR_de_da-DK_cs-CZ_ar.jar"
+kind = "jar"
+size = 127953
+sha256 = "07edcf15fcbe6799599fd8342a978009d59dee368d4e225dfd4899a02df0af2a"
+
+[[files]]
+name = "GPS_V1_0_28_en_es-US_fi-FI_fr-CA_hu-HU_it_fr_nl-NL.jad"
+kind = "jad"
+size = 2014
+sha256 = "d0aa98d4ee291cac6c62cb929ef2ef0dd906bf6ea55c4e8cb47c930934176f74"
+jad_own = { "MIDlet-Jar-URL" = "GPS_V1_0_28_en_es-US_fi-FI_fr-CA_hu-HU_it_fr_nl-NL.jar", "MIDlet-Jar-Size" = "127507", "Nokia-Update" = "http://eu.travel.telmap.com/real_update/GPS/lang2/GPS.jad", "Nokia-Cover-URL" = "http://eu.travel.telmap.com/nokia/update/", "MIDlet-Jar-RSA-SHA1" = "F1UNNai6T5wtbMScXRMJj9lUoOh/u00swJw52/Whyi1iwBC+lHvIcWEY8/xU8mh9q7YGtTbGlseSkVW5swQLgXrmuSBUiZcESNlrfn4pBU8J/qBbzl8Aqo9m08dlkXesGE8MYUeKvRaP5X0ocrLkSW+85jQl8PS/ZmQPTgYbRzc=" }
+
+[[files]]
+name = "GPS_V1_0_28_en_es-US_fi-FI_fr-CA_hu-HU_it_fr_nl-NL.jar"
+kind = "jar"
+size = 127507
+sha256 = "b07564e8b1a11d488d444fbef742dba92186ccaf1bddb57f67618b30c012637e"
+
+[[files]]
+name = "GPS_V1_0_28_en_he-IL_no-NO_pl-PL_pt-PT_ru-RU_sv_tr-TR.jad"
+kind = "jad"
+size = 2017
+sha256 = "737046166048a053d4ae7b72dd91c7ee1febf4d1047abc0bc06f535d1ad798f0"
+jad_own = { "MIDlet-Jar-URL" = "GPS_V1_0_28_en_he-IL_no-NO_pl-PL_pt-PT_ru-RU_sv_tr-TR.jar", "MIDlet-Jar-Size" = "127472", "Nokia-Update" = "http://eu.travel.telmap.com/real_update/GPS/lang3/GPS.jad", "Nokia-Cover-URL" = "http://eu.travel.telmap.com/nokia/update/", "MIDlet-Jar-RSA-SHA1" = "oBAeOTMjon/+fAytB6q1OrCwd8ik2prdUBBh8hV1VNrwEJCp16dIPcxsGTrMyfftW2YW7ERBVQmGlTOD2UYtBzuKIOC8bvN68vuWRu069AQkNquQUCcgjfYAjPuqxQMhWCg29pq1aaaHG4LeDi6Qk/Sqq4oWT2cVqAPh3OxODa8=" }
+
+[[files]]
+name = "GPS_V1_0_28_en_he-IL_no-NO_pl-PL_pt-PT_ru-RU_sv_tr-TR.jar"
+kind = "jar"
+size = 127472
+sha256 = "1eb66d37ead49ae21d4cd93416760dad67b3577c09ddfc5b9c6fa39028d19fd2"
+
+[jad] # the attributes the three JADs share, verbatim
+"MIDlet-Name" = "GPS"
+"MIDlet-Vendor" = "Nokia"
+"MIDlet-Version" = "1.0.28"
+"MIDlet-Permissions" = "javax.microedition.io.Connector.http,javax.microedition.io.Connector.sms,javax.wireless.messaging.sms.send,javax.microedition.io.Connector.lcif"
+"MIDlet-1" = "GPS, /images/App.png, com.nokia.gps.outdoor.OutdoorMidlet"
+"MicroEdition-Configuration" = "CLDC-1.1"
+"MicroEdition-Profile" = "MIDP-2.0"
+"MIDlet-Certificate-1-1" = "MIIDhDCCAmygAwIBAgIEP/6QRDANBgkqhkiG9w0BAQUFADAzMQ4wDAYDVQQKEwVOb2tpYTEhMB8GA1UEAxMYTm9raWEgQ29udGVudCBTaWduaW5nIENBMB4XDTA0MDEwOTExMjgwNFoXDTE2MDEwMjExMDUwNFowKDEOMAwGA1UEChMFTm9raWExFjAUBgNVBAMTDU5va2lhIENvbnRlbnQwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAKopCJKsEcF+Xj8nWUQZWxDls0gj93WXJvwmuLTZXbZwmT1S/NKcxu4yE8PCBKVK1VZEr6iKtQ42uP6SOm6KHHAaBejGaQobapAoBO/ShLTDtOp+0+ypmFBRkZTHe5Zy5qZLrA5Xu57Fg4eRi6OQvDw9NH40YByP4S6H1o8TYKBZAgMBAAGjggEtMIIBKTAOBgNVHQ8BAf8EBAMCB4AwEwYDVR0lBAwwCgYIKwYBBQUHAwMwggEABgNVHSAEgfgwgfUwgfIGCysGAQQBXgExAQMBMIHiMIHRBggrBgEFBQcCAjCBxBqBwVJlbGlhbmNlIG9uIHRoaXMgY2VydGlmaWNhdGUgYnkgYW55IHBhcnR5IGFzc3VtZXMgYWNjZXB0YW5jZSBvZiB0aGUgc3RhbmRhcmQgdGVybXMgYW5kIGNvbmRpdGlvbnMgYW5kIGxpbWl0YXRpb25zIG9mIHVzZSwgYXMgZGV0YWlsZWQgaW4gdGhlIENlcnRpZmljYXRlIFByYWN0aWNlIFN0YXRlbWVudCBhdmFpbGFibGUgZnJvbSBOb2tpYS4wDAYIKwYBBQUHAgEWADANBgkqhkiG9w0BAQUFAAOCAQEAwnaWgk5dpzuuJEtAiswgU545ZueVWOfEZ4veS3xvgBaEVeiS2Z5MDql/y+oA0xflrsh94KrjDg2Sq2vRY+ndPtRGX8dxhw52k7rm3SIkIXbS9FJJwg02WzhlcYijGGS53HlWv+zaHcLO/AX2oJcBZb3DMUkjEim/KPpdR4vyqvXa9IztPajv25DbUV4TQxHCqYOAE0zoXCQon3yi5g7AqgpzmEL4O7LCkRaLKFTj3fqe9HUxHfPDeHmHJ/kbrXlvho6gcP+OhTMRd82Kqw808YxTQWw+qsLlhjXu/GIpe6IhsIP3Mwh9CW0TNMkuPe3jFV5aAwPpaAVWSxT0+UmP+Q=="
+
+[facts]
+signed = true
+certificate = "subject O=Nokia, CN=Nokia Content; issuer O=Nokia, CN=Nokia Content Signing CA; valid 2004-01-09 11:28:04Z to 2016-01-02 11:05:04Z [C: the JAD's certificate, decoded]"
+lcif = "asks for javax.microedition.io.Connector.lcif: it talks to the GPS shell over the cover's connection [C: the JAD]; what it sends is not read yet"
+notes = "Installing it needs the phone's date inside its certificate's validity (2004-01-09 to 2016-01-02) [D: MIDP 2.0's signed-suite rules]. It carries Nokia-Cover-URL and Nokia-Update attributes (telmap.com, the Travel guide's service). The JAR manifests agree with the JADs (CLDC-1.1, MIDP-2.0, built by Apache Ant 1.5.1); 86 members each; no class file opened."

@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: MPL-2.0
+# The one way to ask for a file's removal (NOTICE.md's "Takedown"): a GitHub issue form, no e-mail address.
+name: Takedown request
+description: Ask for a file of this repository that you hold the rights to, or act for whoever does, to be removed.
+title: "Takedown: "
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form if you hold the rights to a file of this repository, or act for whoever does, and want it removed.
+        The file is removed from the default branch at once, and no release from the next one on ships it; you are
+        answered here. Each file's rights holder, source and terms as the project recorded them are its row of
+        `ATTRIBUTION.tsv`.
+  - type: input
+    id: file
+    attributes:
+      label: The file
+      description: Its path in this repository, or its row of ATTRIBUTION.tsv.
+      placeholder: skins/<package>/<file>.webp
+    validations:
+      required: true
+  - type: input
+    id: holder
+    attributes:
+      label: Whose it is
+      description: The rights holder, and whether you are the holder or act for it.
+    validations:
+      required: true
+  - type: textarea
+    id: basis
+    attributes:
+      label: Why it should be removed
+      description: The rights you hold in the file, and anything else the project should know.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I hold the rights to this file, or am authorised to act for whoever does.
+          required: true

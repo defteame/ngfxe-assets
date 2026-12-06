@@ -1,0 +1,48 @@
+id = "cc-239d-nfc-payment-shell"
+type = "CC-239D"
+name = "Nokia NFC shell for Payment and Ticketing"
+fits = ["rh-37"]
+fcc_id = "PYAR3"
+functions = ["an RFID/NFC reader-writer at 13.56 MHz", "a smart-card secure element", "four RFID tags in the box"]
+installs = ["cover-browser", "service-discovery"]
+evidence = """
+[W] FCC ID PYAR3 (IC 661V-R3), granted 2005-07-14: the label reads "TYPE: CC-239D"; the test report \
+names a "CC-239D RFID cover ... for NOKIA mobile phone 3220" (RH-37). [W] The user guide 0903611 (for the Nokia 3220): \
+Service Discovery preinstalled in the shell, installed through Cover browser; the shell carries a secure element for \
+payment and ticketing."""
+
+[[sources]]
+what = "the user guide 0903611 as filed (PYAR3)"
+file = "PYAR3-Manual-561970.pdf"
+url = "https://fccid.io/PYAR3/User-Manual/Manual-561970.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 559479
+sha256 = "c09daa6e0e1e406a8d45edde08fff44ce7b872aa14e86d62d365cfaba1f0f3cc"
+
+[[sources]]
+what = "the label (PYAR3): the type CC-239D"
+file = "PYAR3-Label-561964.pdf"
+url = "https://fccid.io/PYAR3/Label/FCC-ID-label-561964.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 65625
+sha256 = "32846ea1d54a5b82189691029b911839cddcd0d29b0e38d912e9c12d94ae85a2"
+
+[[sources]]
+what = "the test report (PYAR3): CC-239D, an RFID cover for the 3220 (RH-37)"
+file = "PYAR3-Test-report-561968.pdf"
+url = "https://fccid.io/PYAR3/Test-Report/Test-report-561968.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 427227
+sha256 = "447204a4ada45351629b67ca740e270c33c6cf3accbac8b8a5cac9c28ac9e840"
+
+[[sources]]
+what = "the internal photos (PYAR3)"
+file = "PYAR3-Internal-photos-561965.pdf"
+url = "https://fccid.io/PYAR3/Internal-Photos/Internal-photos-561965.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 297624
+sha256 = "e952e400f75e8478a7376de65b420b0d59aea837b4833391f7778c92f2cc7100"

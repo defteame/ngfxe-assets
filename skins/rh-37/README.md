@@ -1,0 +1,82 @@
+# rh-37 — Nokia 3220 (RH-37)
+
+Four looks: `blue`, the product's default (`rh-37/blue`); `red`; `fun-shell-red`, the red Xpress-on Fun Shell; and
+`nfc-shell`, the NFC Shell. Made and measured as [the skins' README](../README.md) says.
+
+| Look | View | Picture | Pixels | Nokia's original, as the Internet Archive captured it |
+|---|---|---|---|---|
+| `blue` | front | `blue-front.webp` | 874 × 1240 | `3220_05_lowres.jpg`, the press photo bank's low-resolution JPEG, 874 × 1240 ([captured 20 October 2005](https://web.archive.org/web/20051020154129id_/http://nds2.photos.nokia.com/press/photo/phones/jpeg/3220_05_lowres.jpg)) |
+| `red` | front | `red-front.webp` | 874 × 1240 | `3220_04_lowres.jpg`, 874 × 1240 ([captured 20 October 2005](http://web.archive.org/web/20051020154041id_/http://nds2.photos.nokia.com/press/photo/phones/jpeg/3220_04_lowres.jpg)) |
+| `fun-shell-red` | front | `fun-shell-red-front.webp` | 874 × 1240 | `CC_140D_02_lowres.jpg`, the Fun Shell in red and white, 874 × 1240 ([captured 12 September 2004](http://web.archive.org/web/20040912115345id_/http://nds2.photos.nokia.com:80/press/photo/accessories/jpeg/CC_140D_02_lowres.jpg)) |
+| `fun-shell-red` | back | `fun-shell-red-back.webp` | 874 × 1240 | `CC_140D_04_lowres.jpg`, the Fun Shell's back, 874 × 1240 ([captured 20 October 2005](http://web.archive.org/web/20051020154019id_/http://nds2.photos.nokia.com/press/photo/accessories/jpeg/CC_140D_04_lowres.jpg)) |
+| `nfc-shell` | front | `nfc-shell-front.webp` | 2048 × 1543 | `SePe_front_hi_res.jpg`, 3543 × 2669, a rendering in the NFC trial's press kit `Nokia3220wShell.zip` ([captured 24 December 2006](http://web.archive.org/web/20061224062204id_/http://www.nokia-americaspress.com:80/nfc/Nokia3220wShell.zip)): its right-hand phone, the front with the standard blue cover |
+| `nfc-shell` | back | `nfc-shell-back.webp` | 2048 × 1543 | the same rendering's left-hand phone: the back in the NFC Shell |
+| `nfc-shell` | left | `nfc-shell-left.webp` | 1536 × 2048 | `SePe_connect_hi_res.jpg`, 2657 × 3543, from the same kit: its right-hand phone, the left side square on |
+
+## Credit and terms
+
+**Credit:** Nokia press image, 2004, for the press photo bank's pictures. **Terms**, as the press photo bank printed
+them on its 3220 page: "Press Use Only. Copyright © Nokia, 2004. These pictures are intended for press use only. The
+pictures must not be altered in any way."
+
+The NFC Shell's three pictures are Nokia's renderings, not photographs, from the NFC trial's press kit of 2005, credited
+"Nokia press image, 2005": their JPEGs were written on 21 January 2005 \[C: each original's EXIF `DateTime`\]. The kit's
+index page was not archived, so their terms are not known.
+
+The recipe first reduces the NFC Shell's renderings to 2,048 pixels on the long edge (`reduce`, area-averaged), because
+a phone's browser decodes a picture twice. Its front and back share one rendering of two phones, each with the other
+phone cut through as a hole; the left side has the angled back beside it and the picture's last row cut through.
+
+## Screens, frames and scales
+
+Each frame reaches up to 16 pixels around the phone \[S\]. Each scale is over the phone's published 104.5 mm \[D\].
+
+| View | Screen (x, y, width, height) | How the screen was found | Frame | Scale (pixels per mm) |
+|---|---|---|---|---|
+| blue front | `[275, 279, 320, 320]` | the glass's edges at 275.31, 594.40, 279.42, 598.00: 2.49 photo pixels a phone pixel \[C\] | `[140, 1, 589, 1225]` | `11.42` (1,193 pixels) |
+| red front | `[278, 281, 320, 318]` | the glass's edges at 278.46, 597.37, 281.28, 598.81: 2.49 photo pixels a phone pixel \[C\] | `[143, 1, 591, 1226]` | `11.44` (1,195 pixels) |
+| fun-shell-red front | `[278, 299, 311, 309]` | the blue front's, mapped by the affine that aligns the two pictures' outlines (the shell's screen shows a light message) \[D\] | `[148, 25, 574, 1192]` | `11.1` (1,160 pixels) |
+| fun-shell-red back | — | — | `[148, 21, 575, 1201]` | `11.19` (1,169 pixels) |
+| nfc-shell front | `[1368, 395, 385, 390]` | the rendered screen's white area, 664 × 674 pixels on the full rendering, scaled to the reduced picture \[C\] | `[1215, 77, 668, 1389]` | `13.11` (1,370.5 pixels) |
+| nfc-shell back | — | — | `[147, 74, 676, 1423]` | `13.44` (1,404.5 pixels) |
+| nfc-shell left | — | — | `[987, 86, 429, 1861]` | `17.64` (1,843 pixels) |
+
+## Keys
+
+The 3220 has 22 keys \[C\]: the two soft keys, Send and End, the five-way key (four directions and its centre,
+`select`), the twelve keypad keys and the power key on the top; no volume keys. Each front places all 22, each back the
+power key, the left side none.
+
+- **Fitted** \[C\]: every key sits on a cap, one fair spline as convex as the cap, cut into its keys along the crease
+  between them. The caps are the rockers (a soft key with Send or End; 1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9
+  and `#`) and the five-way dish, cut along its diagonals and round `select`, its flat middle, of which the pictures
+  show no edge. Mirror caps are one shape mirrored about the phone's axis where both then fit.
+- **Redrawn by hand** \[S\] on the blue front in the skin editor, pinned: 2, 5 and their rocker's cap. On the red and
+  Fun Shell fronts, 5 is the blue's, mapped by the similarity that registers the blue's outline on that front's (under a
+  pixel apart on average); 2 is the blue's, mapped by the affine map that best aligns the two photos' other keys and
+  placed as on the blue; and their cap is fitted onto their outer edges within half a pixel \[C\]; all pinned.
+- **The NFC Shell's front**, a rendering with its own keymat, is fitted the same way at its own scale. Its 1-and-4 and
+  3-and-6 rockers are set by hand \[S\] as fitted on the full-size rendering, one shape mirrored, pinned. Its rocker of
+  2 and 5 and their keys are drawn as on the blue cover \[S\], pinned: the top brought up 1.5 pixels into the dark gap
+  above the cap and the bottom down 1 pixel to the gap below, each straight along the cap's edge, by moving the
+  outlines' control polygons so that their curves stay fair.
+- **Power key** \[S\]: on the top rim's middle (the product catalog: the power key on top).
+- **Below the threshold** \[C\]: rockers whose mirror pair is one shape while the picture's two differ a little, or
+  which are a little narrower on one side than their own mirror. On the blue front, 1 and 4 with 3 and 6; on the red, 7
+  and `*` with 9 and `#`, and 8 and 0; on the Fun Shell front, 1 and 4 with 3 and 6, and 7 and `*` with 9 and `#`; on
+  the NFC Shell rendering, the two soft keys' rockers (the right one a little wider than the left's mirror), and 8
+  and 0. Each outline lies within 2 to 4 pixels of its cap's face outline.
+
+## Lights
+
+**The four grips** light on every front and back: an emitter per grip for its light (`grip.upper-left`,
+`grip.upper-right`, `grip.lower-left`, `grip.lower-right`), shaped as the translucent grip, its glow 24 pixels (28 on
+the NFC Shell's reduced pictures). On the blue, red and Fun Shell pictures each grip is traced row by row along its grey
+run at the edge, the outer edge 2 pixels out \[D\]. On the NFC Shell renderings the Fun Shell's grips are mapped by the
+two frames' affine \[S\], each row's outer edge then set on the rendering's silhouette. On a back the phone's left grip
+is the picture's right.
+
+**The Fun Shell's twelve LEDs:** the look `fun-shell-red` wears the part `fun-shell`, and its back places the cover's
+strip of LEDs down its middle, `fun-shell.led-1` at the top to `fun-shell.led-12`: a 20-pixel circle at each LED
+package's middle, at x 431, one every 43.3 pixels from y 562, its glow 12 pixels \[D\]. The emulated phone never drives
+them; the app lights them only when it shows wave messaging (*Wave a message*).

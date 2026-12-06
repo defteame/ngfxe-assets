@@ -1,0 +1,56 @@
+id = "cc-197d-rfid-reader-shell"
+type = "CC-197D"
+name = "Nokia Xpress-on RFID Reader Shell (Nokia Mobile RFID Kit)"
+fits = ["npl-5"]
+fcc_id = "LJPR1"
+functions = ["an RFID reader at 13.56 MHz"]
+installs = ["cover-browser", "shortcut", "recorddata"]
+evidence = """
+[W] FCC ID LJPR1 (IC 661E-R1), granted 2004-06-12: the label locates CC-197D; the test report's model \
+number is CC-197D. [W] The Nokia Mobile RFID Kit's user guide DN0460429 ("only compatible with the Nokia 5140"): the \
+kit's Reader Shell installs Cover browser on attach, which downloads two Java applications, Shortcut and RecordData."""
+
+[[sources]]
+what = "the Nokia Mobile RFID Kit's user guide DN0460429 as filed (LJPR1)"
+file = "LJPR1-Manual-430583.pdf"
+url = "https://fccid.io/LJPR1/User-Manual/Manual-430583.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 478231
+sha256 = "6125c7a0d4b5955ef94a670928076a021f7dddbc8871f8fae48209714740d37f"
+
+[[sources]]
+what = "the FCC statements (LJPR1)"
+file = "LJPR1-FCC-statements-430584.pdf"
+url = "https://fccid.io/LJPR1/User-Manual/FCC-statements-430584.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 10143
+sha256 = "2f1e9ed6ae54f25bb2b0f94989929c4706f7eb12c124581903f37fca085b36ec"
+
+[[sources]]
+what = "the label (LJPR1): the type CC-197D"
+file = "LJPR1-Label-430577.pdf"
+url = "https://fccid.io/LJPR1/Label/FCC-ID-430577.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 59943
+sha256 = "406ef989da24325c4052dd70aac56aa79ea26edc87119a6478be9b34b0566d06"
+
+[[sources]]
+what = "the test report (LJPR1): model CC-197D"
+file = "LJPR1-Test-report-430581.pdf"
+url = "https://fccid.io/LJPR1/Test-Report/Test-report-revised-430581.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 350607
+sha256 = "bfd64c514ddde345dd5dd6c9d19bcc2a64af70b67257f25890a145bc32a72bef"
+
+[[sources]]
+what = "the internal photos (LJPR1)"
+file = "LJPR1-Internal-photos-430578.pdf"
+url = "https://fccid.io/LJPR1/Internal-Photos/Internal-photos-revised-430578.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 69200
+sha256 = "b252a6ba7108c0b587068b95c3e16d74342f18e1363e5d099d1ddf00d10d7a85"

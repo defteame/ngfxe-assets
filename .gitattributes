@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MPL-2.0
+# ngfxe-assets: the skins' pictures are plain git, never Git LFS; text is LF.
+* text=auto eol=lf
+*.md   text diff=markdown
+*.json text
+*.toml text
+*.tsv  text
+*.webp binary
+*.png  binary
+*.jpg  binary
+*.opus   binary
+*.frames binary
+# the sounds' record: its bytes are the set's identity (a replay log names its SHA-256), stored as they are
+sounds/sounds.json -text
+# the device content's archived files, each kind's original/ and memory/: byte for byte
+device-content/**/original/** -text -diff binary
+device-content/**/memory/** -text -diff binary

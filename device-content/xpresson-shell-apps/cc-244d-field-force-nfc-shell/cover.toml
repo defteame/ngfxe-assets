@@ -1,0 +1,39 @@
+id = "cc-244d-field-force-nfc-shell"
+type = "CC-244D"
+name = "Nokia Field Force NFC Shell"
+fits = ["npl-5"]
+fcc_id = "LJPR4"
+functions = ["an RFID/NFC reader-writer at 13.56 MHz"]
+installs = ["cover-browser", "service-discovery"]
+evidence = """
+[W] FCC ID LJPR4 (IC 661E-R4), granted 2006-04-27: the label reads "TYPE: CC-244D". [W] The user \
+guides 9249286 (as filed) and 9249001 (for the Nokia 5140 and the Nokia 5140i; their declarations name CC-244D): the \
+shell stores Service Discovery (preinstalled) and Cover browser, installed on attach. Fits the 5140i too, which \
+ngfxe's catalog does not carry yet."""
+
+[[sources]]
+what = "the user guide 9249286 as filed (LJPR4)"
+file = "LJPR4-Manual-651648.pdf"
+url = "https://fccid.io/LJPR4/User-Manual/Manual-651648.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 393914
+sha256 = "e9e2b45be5385287ad5db968ce17404767fe0fc1d3e54b137587abc3cbac5153"
+
+[[sources]]
+what = "the label (LJPR4): the type CC-244D"
+file = "LJPR4-Label-651641.pdf"
+url = "https://fccid.io/LJPR4/Label/FCC-ID-651641.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 35171
+sha256 = "d5687786ac4e41c46fc9398660d72d0f9fe8b2d4926aec6c0f47ae5df13345dc"
+
+[[sources]]
+what = "the user guide 9249001"
+file = "Nokia_5140i_NFC_shell_UG_en.pdf"
+url = "http://nds1.webapps.microsoft.com/phones/files/guides/Nokia_5140i_NFC_shell_UG_en.pdf"
+archived_url = "-"
+retrieved = "2026-10-20"
+size = 172780
+sha256 = "7ae1ffe688253ec2d312f112109a85c0cc4e6516e4e3b27f040ea43aebcc6dc1"
