@@ -36,16 +36,29 @@ shadow under the phone, which would show as a grey halo on a dark page.
 The picture places all 24 keys of the 6230 \[C\]: the two soft keys, Send and End, the navigation key (four directions
 and its press, `select`), the twelve keypad keys, the two volume keys and the power key.
 
-- **Fitted** \[C\]: the keypad's caps by their own straight sides, rounded corners and curves, `*` and `#` as fair
-  splines. Each symmetric pair is one shape mirrored in the keypad's plane, and each key of the middle column is its own
-  mirror image. The navigation key is a cap, one fair spline, its four directions cut along its diagonals and round
-  `select`, its centre square as measured.
-- **Below the threshold** \[C\]: every face key but 2, 5, 8 and 0, and the navigation key. Their outlines lie on the
-  keys' dark faces, and the score finds the edge on the lit rim below a cap or the black line above it, 2 to 3 pixels
-  off the face. Each symmetric pair is one mirrored shape (the soft keys, Send and End, 1 and 3, 4 and 6, 7 and 9, `*`
-  and `#`), and the navigation key's foot runs along the lit rim below it.
-- **Volume keys** \[S\]: on the left side (the product catalog: *The volume keys are on the left side*; Nokia's angled
-  press photo of the graphite 6230 shows the rocker there), shown on the front as the left rim's light strip over rows
-  290–560. `volup` is the upper half and `voldown` the lower, each from the frame's edge to 16 pixels in over the side.
-  The bump on the right rim is the loudspeaker.
-- **Power key** \[S\]: on the top's middle (the product catalog: the power key on top).
+- Fitted on the original \[C\]: each cap's edge read at the original's full size as the fit's score reads it, where the
+  cap, with its lit lip below and its lit side, falls into the gap round it; each outline a plain shape fitted to that
+  edge. The soft keys, Send, End and the side columns' keys are four corners, each rounded; 2, 5 and 8 the same with
+  their top and foot arched, about 3 pixels lower in the middle, as the keypad curves.
+- Symmetric about x = 580.5 \[C\], the axis of the middle column and of the side keys' inner sides: each pair is one
+  shape mirrored (the soft keys, Send and End, 1 and 3, 4 and 6, 7 and 9) and 2, 5 and 8 are each their own mirror
+  image. The photo shows each left key's outer side about 9 pixels further out than its partner's, so a pair's shape is
+  the mean of its two caps' and each outer side lies about 5 pixels off its cap.
+- Below the threshold \[C\]: those ten keys, for their outer sides.
+- The navigation key \[C\], pinned: one cap, symmetric about its own upright axis (x = 580.7), its sides leaning in from
+  241 pixels apart at the top to 231 at the foot, its top a little arched with rounded corners and its foot the lit lip's
+  lower edge. The cap shows no grooves: it tilts as one piece. `select` is a rounded square 100 pixels across where the
+  cap's diagonals cross, and the four directions are the rest of the cap cut along its diagonals, each 2 pixels from its
+  neighbours and from `select`. The dish and its blue mark stand 7 pixels left of the cap's axis in the photo.
+- `*` and `#` \[C\], pinned: one piece, the bottom row's corners joined under the 0 key's chrome U, where neither this
+  photo nor Nokia's angled one shows a seam; a cap symmetric about the keypad's axis, its half the mean of the two sides'
+  shapes, cut into the two keys at the axis.
+- `0` \[C\], pinned: its own shape, its top arched, its sides leaning in and each lower corner rounded into the lit lip's
+  lower edge as the photo shows it (the left one rounder), within 0.3 mm of its mirror image.
+- Volume keys \[S\]: on the left side (the product catalog: *The volume keys are on the left side*; Nokia's angled
+  press photo of the graphite 6230 shows the rocker there), shown on the front as the strip the rocker makes out of the
+  left rim over rows 288–562. `volup` is the upper half and `voldown` the lower, each a target from the frame's edge
+  to as far in over the side, so its middle, where the app marks the key, runs along the strip. The bump on the right
+  rim is the loudspeaker.
+- Power key \[S\]: on the top's middle (the product catalog: the power key on top), a target 91 pixels long on the
+  phone's axis, 16 pixels above and below the top's rim.
