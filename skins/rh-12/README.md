@@ -40,11 +40,13 @@ and its press, `select`), the twelve keypad keys, the two volume keys and the po
   cap, with its lit lip below and its lit side, falls into the gap round it; each outline a plain shape fitted to that
   edge. The soft keys, Send, End and the side columns' keys are four corners, each rounded; 2, 5 and 8 the same with
   their top and foot arched, about 3 pixels lower in the middle, as the keypad curves.
-- Symmetric about x = 580.5 \[C\], the axis of the middle column and of the side keys' inner sides: each pair is one
-  shape mirrored (the soft keys, Send and End, 1 and 3, 4 and 6, 7 and 9) and 2, 5 and 8 are each their own mirror
-  image. The photo shows each left key's outer side about 9 pixels further out than its partner's, so a pair's shape is
-  the mean of its two caps' and each outer side lies about 5 pixels off its cap.
-- Below the threshold \[C\]: those ten keys, for their outer sides.
+- Symmetric about x = 580.5 \[C\], the axis of the middle column and of the side keys' inner sides; 2, 5 and 8 are each
+  their own mirror image. The photo shows each left key's outer side about 9 pixels further out than its partner's.
+  4 and 6, the pair the keypad's axis is found from with the middle column, are one shape mirrored, the mean of their
+  two caps', so each outer side lies up to 4 pixels off its cap. The other pairs (the soft keys, Send and End, 1 and 3,
+  7 and 9) are pinned: each key on its own cap's edge, the two moved toward each other's mirror image alike, as far as
+  a pinned pair's 0.3 mm asks (about 2 pixels at the outer sides).
+- Below the threshold \[C\]: 4 and 6, for their outer sides.
 - The navigation key \[C\], pinned: one cap, symmetric about its own upright axis (x = 580.7), its sides leaning in from
   241 pixels apart at the top to 231 at the foot, its top a little arched with rounded corners and its foot the lit lip's
   lower edge. The cap shows no grooves: it tilts as one piece. `select` is a rounded square 100 pixels across where the
