@@ -41,6 +41,7 @@ Work from an ngfxe checkout, where this repository is `modules/ngfxe-assets`, an
 | add device content | its folder, records and rows of `catalogue.tsv`, as [`device-content/README.md`](device-content/README.md) says |
 | add or change a product catalog picture | the picture here and its record in `src/product-catalog/data/`, then `cargo xtask catalog check` |
 | take down a product catalog picture | `cargo xtask catalog withdraw <picture>` |
+| make the test media again | the commands in [`test-media/README.md`](test-media/README.md), then each file's row of `test-media/test-media.tsv` |
 | after any of these | `cargo xtask assets attribution`, then `cargo xtask validate` |
 
 Each part is held to ngfxe's
