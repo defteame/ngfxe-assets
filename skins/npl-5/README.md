@@ -22,8 +22,8 @@ reaches up to 16 pixels around the phone \[S\]. Each scale is over the phone's p
 
 | View | Screen (x, y, width, height) | Measured | Frame | Scale (pixels per mm) |
 |---|---|---|---|---|
-| blue front | `[225, 473, 502, 493]` | 503.6 × 491.7 pixels, about 3.9 photo pixels a phone pixel; the width trimmed by a pixel and a half each side to the screen's square within 2 % \[S\] | `[43, 42, 858, 1925]` | `17.77` (1,893 pixels) |
-| red front | `[182, 285, 331, 330]` | 330.1 × 329.4 pixels, about 2.6 photo pixels a phone pixel | `[57, 0, 583, 1283]`, 7 pixels above the phone (the picture's top) | `11.83` (1,260 pixels) |
+| blue front | `[225, 473, 502, 493]` | 503.6 × 491.7 pixels, about 3.8 photo pixels a phone pixel; the width trimmed by a pixel and a half each side to the screen's square within 2 % \[S\] | `[43, 42, 858, 1925]` | `17.77` (1,893 pixels) |
+| red front | `[182, 285, 331, 330]` | 330.1 × 329.4 pixels, about 2.5 photo pixels a phone pixel | `[57, 0, 583, 1283]`, 7 pixels above the phone (the picture's top) | `11.83` (1,260 pixels) |
 
 ## Keys
 

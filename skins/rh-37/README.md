@@ -33,8 +33,8 @@ Each frame reaches up to 16 pixels around the phone \[S\]. Each scale is over th
 
 | View | Screen (x, y, width, height) | How the screen was found | Frame | Scale (pixels per mm) |
 |---|---|---|---|---|
-| blue front | `[275, 279, 320, 320]` | the glass's edges at 275.31, 594.40, 279.42, 598.00: 2.49 photo pixels a phone pixel \[C\] | `[140, 1, 589, 1225]` | `11.42` (1,193 pixels) |
-| red front | `[278, 281, 320, 318]` | the glass's edges at 278.46, 597.37, 281.28, 598.81: 2.49 photo pixels a phone pixel \[C\] | `[143, 1, 591, 1226]` | `11.44` (1,195 pixels) |
+| blue front | `[275, 279, 320, 320]` | the glass's edges at 275.31, 594.40, 279.42, 598.00: 2.45 photo pixels a phone pixel \[C\] | `[140, 1, 589, 1225]` | `11.42` (1,193 pixels) |
+| red front | `[278, 281, 320, 318]` | the glass's edges at 278.46, 597.37, 281.28, 598.81: 2.45 photo pixels a phone pixel \[C\] | `[143, 1, 591, 1226]` | `11.44` (1,195 pixels) |
 | fun-shell-red front | `[278, 299, 311, 309]` | the blue front's, mapped by the affine that aligns the two pictures' outlines (the shell's screen shows a light message) \[D\] | `[148, 25, 574, 1192]` | `11.1` (1,160 pixels) |
 | fun-shell-red back | — | — | `[148, 21, 575, 1201]` | `11.19` (1,169 pixels) |
 | nfc-shell front | `[1368, 395, 385, 390]` | the rendered screen's white area, 664 × 674 pixels on the full rendering, scaled to the reduced picture \[C\] | `[1215, 77, 668, 1389]` | `13.11` (1,370.5 pixels) |

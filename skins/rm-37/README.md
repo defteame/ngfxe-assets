@@ -22,7 +22,7 @@ profile.
 ## Screen, frames and scales
 
 The front's screen is `[198, 347, 340, 343]` (x, y, width, height), from the glass's edges at 198.28, 537.86 (left,
-right) and 347.49, 690.03 (top, bottom) in sRGB: about 2.66 photo pixels a phone pixel \[C\]. Each scale is over the
+right) and 347.49, 690.03 (top, bottom) in sRGB: about 2.62 photo pixels a phone pixel \[C\]. Each scale is over the
 phone's published 106 mm \[D\].
 
 | View | Frame | Scale (pixels per mm) |
