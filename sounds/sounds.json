@@ -1,10 +1,13 @@
 {
   "schema": "ngfxe.sounds/1",
-  "about": "The emulator’s built-in sounds: the FM radio’s five stations, what a call’s far end plays and the microphone’s sound when none is chosen — three pieces of Kevin MacLeod’s music and test patterns the project makes. Each file’s licence is its piece’s, never the code’s.",
+  "about": "The emulator’s built-in sounds: the FM radio’s five stations, what a call’s far end plays, the operator’s streaming clip and the microphone’s sound when none is chosen — three pieces of Kevin MacLeod’s music and test patterns the project makes. Each file’s licence is its piece’s, never the code’s.",
   "rules": [
     "sound-set",
     "sound-licences",
     "music-set"
+  ],
+  "extends": [
+    "7f3723293286a460a8625ec0a1bfb221038a56d7d85158ca6fe33ba1106da991"
   ],
   "pieces": [
     {
@@ -475,7 +478,7 @@
     {
       "id": "calls/arpeggio",
       "piece": "arpeggio",
-      "use": "a call to or from a number ending 4 or 9",
+      "use": "a call to or from a number ending 4 or 9, and the operator’s streaming clip",
       "recipe": {
         "from_ms": 0,
         "length_ms": 0,
@@ -489,10 +492,13 @@
         "music": false,
         "frames": [
           "fr",
-          "amr122"
+          "amr122",
+          "amr102",
+          "amr795",
+          "amr475"
         ]
       },
-      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s, AMR 10.2 kbit/s, AMR 7.95 kbit/s, AMR 4.75 kbit/s).",
       "file": "calls/arpeggio.opus",
       "bytes": 10751,
       "sha256": "862a385ecab678546833cec98508dc584090aac9ddc51819080074c192e2b778",
@@ -520,13 +526,37 @@
           "sha256": "54f6de12c3d3af54d255520120fcb06e0676e28fd2e50f308cb756d33e0fac66",
           "count": 451,
           "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr102",
+          "file": "calls/arpeggio.amr102.frames",
+          "bytes": 11726,
+          "sha256": "855a7b68a4da8ff08ee2a1408702eebad6b3bb4c46ef5eadc1c43ddc1aef701b",
+          "count": 451,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr795",
+          "file": "calls/arpeggio.amr795.frames",
+          "bytes": 9020,
+          "sha256": "08a9cc7cd2669baa3aeae1aedace8583fc8fdc25b8817c25e7304edc447b158d",
+          "count": 451,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr475",
+          "file": "calls/arpeggio.amr475.frames",
+          "bytes": 5412,
+          "sha256": "7f66c90aee5d73bfc514a2dcc96f8e301f6ead5f7cfbe016762e1f1a6675bca4",
+          "count": 451,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
         }
       ]
     },
     {
       "id": "calls/glide",
       "piece": "glide",
-      "use": "a call to or from a number ending 5 or 0",
+      "use": "a call to or from a number ending 5 or 0, and the operator’s streaming clip",
       "recipe": {
         "from_ms": 0,
         "length_ms": 0,
@@ -540,10 +570,13 @@
         "music": false,
         "frames": [
           "fr",
-          "amr122"
+          "amr122",
+          "amr102",
+          "amr795",
+          "amr475"
         ]
       },
-      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s, AMR 10.2 kbit/s, AMR 7.95 kbit/s, AMR 4.75 kbit/s).",
       "file": "calls/glide.opus",
       "bytes": 15103,
       "sha256": "5acd8e60717a55c079894f86e029e1257c5f4a8babda77fef07207d1b96fa5aa",
@@ -571,13 +604,37 @@
           "sha256": "c99d16cc1aa96b992b2f42c4bfbb2ea8e6be77b341b4e7b75c1ba7bd6ee684db",
           "count": 526,
           "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr102",
+          "file": "calls/glide.amr102.frames",
+          "bytes": 13676,
+          "sha256": "e1d40ffc25a6fb8078583989d274f7c6da3949dca86b4037b66c3c03befd4b33",
+          "count": 526,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr795",
+          "file": "calls/glide.amr795.frames",
+          "bytes": 10520,
+          "sha256": "be78495061e2a7f3e12db09b1aa8e4ff1991534ad38d4e05988b35c507400f6b",
+          "count": 526,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr475",
+          "file": "calls/glide.amr475.frames",
+          "bytes": 6312,
+          "sha256": "fef5cb9c779395b18ef3e949b41427adb4b5335d2d2edce5c66ac8a758cc4cb3",
+          "count": 526,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
         }
       ]
     },
     {
       "id": "calls/keypad-tones",
       "piece": "keypad-tones",
-      "use": "a call to or from a number ending 6 or 1",
+      "use": "a call to or from a number ending 6 or 1, and the operator’s streaming clip",
       "recipe": {
         "from_ms": 0,
         "length_ms": 0,
@@ -591,10 +648,13 @@
         "music": false,
         "frames": [
           "fr",
-          "amr122"
+          "amr122",
+          "amr102",
+          "amr795",
+          "amr475"
         ]
       },
-      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s, AMR 10.2 kbit/s, AMR 7.95 kbit/s, AMR 4.75 kbit/s).",
       "file": "calls/keypad-tones.opus",
       "bytes": 7898,
       "sha256": "a126596ccedf8a9b36030153bd8a060eea00a712c953c566a16b744ad4be9937",
@@ -622,13 +682,37 @@
           "sha256": "dbc39f5a58fabab008016d2bf8d6954a1a681703bb8ea2ce220b7ad594aec4aa",
           "count": 301,
           "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr102",
+          "file": "calls/keypad-tones.amr102.frames",
+          "bytes": 7826,
+          "sha256": "3cfa431a0f62a76da5f0da1791cd10ba7dddc6b81ad3fc89bee7f978e8a3593a",
+          "count": 301,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr795",
+          "file": "calls/keypad-tones.amr795.frames",
+          "bytes": 6020,
+          "sha256": "f3298561ae3aee0f6d88ad99ce1c31daf2adcdc229b690f71834567728cec8f1",
+          "count": 301,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr475",
+          "file": "calls/keypad-tones.amr475.frames",
+          "bytes": 3612,
+          "sha256": "e59c92036eca9def9401b26acb4110e6bb660c1ea9da279c5a38778b3ee907f4",
+          "count": 301,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
         }
       ]
     },
     {
       "id": "calls/counting-pips",
       "piece": "counting-pips",
-      "use": "a call to or from a number ending 7 or 2",
+      "use": "a call to or from a number ending 7 or 2, and the operator’s streaming clip",
       "recipe": {
         "from_ms": 0,
         "length_ms": 0,
@@ -642,10 +726,13 @@
         "music": false,
         "frames": [
           "fr",
-          "amr122"
+          "amr122",
+          "amr102",
+          "amr795",
+          "amr475"
         ]
       },
-      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s, AMR 10.2 kbit/s, AMR 7.95 kbit/s, AMR 4.75 kbit/s).",
       "file": "calls/counting-pips.opus",
       "bytes": 5479,
       "sha256": "382d9c60e9ffd995a748339b6ea7ab480544a680dd03b43b45de09948495d7be",
@@ -671,6 +758,30 @@
           "file": "calls/counting-pips.amr122.frames",
           "bytes": 10106,
           "sha256": "cc392f539fde2b15503363994dfdc4d41077fc0e338fbb5045b22431b3748ac0",
+          "count": 326,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr102",
+          "file": "calls/counting-pips.amr102.frames",
+          "bytes": 8476,
+          "sha256": "09c6f4efe1ef251bea602d32914fafc29a4a366142fb1cb885a2c038ccc68eed",
+          "count": 326,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr795",
+          "file": "calls/counting-pips.amr795.frames",
+          "bytes": 6520,
+          "sha256": "98fc735519748e6bb628946bfdaa2359cdc7d3602a0ce4c7631747ca036892bd",
+          "count": 326,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        },
+        {
+          "codec": "amr475",
+          "file": "calls/counting-pips.amr475.frames",
+          "bytes": 3912,
+          "sha256": "f58af3d1ecc5d21203959b64c361461bd264dfd245a374138a7a95f1b38e07b8",
           "count": 326,
           "by": "ffmpeg 8.1.1 libopencore_amrnb"
         }
