@@ -13,16 +13,18 @@ no picture of the 3120 here yet.
 Credit: Nokia press image, 2003. Terms: not known. Nokia USA's photos page offered the press kit's pictures with no
 terms of their own, under the site's copyright line.
 
-The recipe reduces the original to 970 × 2048 (`reduce`, area-averaged), as the web app ships every built-in package.
-The JPEG's colours are CMYK, read through the colour profile it embeds.
+The recipe reduces the original to 970 × 2048 (`reduce`, area-averaged), as the web app ships every built-in package,
+and takes colours within 48 of white as ground (`tolerance`): next to the phone the photo's ground turns a light grey,
+up to 20 from white along the left side and about 50 under the foot, which the usual 8 leaves as bright specks. The
+JPEG's colours are CMYK, read through the colour profile it embeds.
 
 ## Screen, frame and scale
 
 | | Manifest | Measured |
 |---|---|---|
 | Screen | `[252, 469, 494, 495]` (x, y, width, height) | the display's whole glass, 130 × 130 pixels on the cutout, 3.8 picture pixels each, rounded outward \[C\] |
-| Frame | `[109, 104, 781, 1836]` | the outline on the cutout (columns 125–873, rows 120–1923) and 16 pixels around it \[S\] |
-| Scale | `17.72` (pixels per mm) | the phone's 1,804 pixels over its published 101.8 mm \[D\] |
+| Frame | `[113, 105, 777, 1834]` | the outline on the cutout (columns 129–873, rows 121–1922) and 16 pixels around it \[S\] |
+| Scale | `17.7` (pixels per mm) | the phone's 1,802 pixels over its published 101.8 mm \[D\] |
 
 ## Keys
 

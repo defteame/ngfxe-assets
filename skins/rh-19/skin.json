@@ -31,11 +31,12 @@
               "size": [2126, 4488]
             },
             "cutout": {
-              "reduce": [970, 2048]
+              "reduce": [970, 2048],
+              "tolerance": 48
             }
           },
-          "frame": [109, 104, 781, 1836],
-          "scale": 17.72,
+          "frame": [113, 105, 777, 1834],
+          "scale": 17.7,
           "screens": [
             {
               "display": "main",
