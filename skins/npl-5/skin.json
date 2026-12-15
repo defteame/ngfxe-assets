@@ -2,7 +2,7 @@
   "schema": "ngfxe.skin/5",
   "id": "npl-5",
   "title": "Nokia 5140",
-  "version": 7,
+  "version": 8,
   "author": "ngfxe",
   "description": "The Nokia 5140 in blue and in red, each from the front. Its pictures are Nokia's 2004 press photos, cut out of their white ground.",
   "fits": ["NPL-5"],
@@ -39,7 +39,7 @@
           "screens": [
             {
               "display": "main",
-              "rect": [225, 473, 502, 493]
+              "rect": [223, 473, 503, 494]
             }
           ],
           "keys": [
@@ -785,7 +785,7 @@
           "screens": [
             {
               "display": "main",
-              "rect": [182, 285, 331, 330]
+              "rect": [182, 285, 331, 331]
             }
           ],
           "keys": [

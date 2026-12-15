@@ -20,7 +20,7 @@ The bank's high-resolution ZIP was never captured, so this is the largest copy t
 
 | | Manifest | Measured |
 |---|---|---|
-| Screen | `[104, 231, 287, 286]` (x, y, width, height) | edges at 104.31, 390.49 (left, right) and 231.46, 516.82 (top, bottom): about 2.20 photo pixels a phone pixel \[C\] |
+| Screen | `[104, 230, 288, 288]` (x, y, width, height) | edges at 104.31, 390.49 (left, right) and 231.46, 516.82 (top, bottom), about 2.20 photo pixels a phone pixel; one more row above, one below and one more column, as the photo's screen is turned by about 0.45° \[C\] |
 | Frame | `[2, 10, 492, 1122]` | the outline at x 18–477, y 26–1115, and 16 pixels around it \[S\] |
 | Scale | `10.38` (pixels per mm) | the phone's 1,090 pixels over its published 105 mm \[D\] |
 

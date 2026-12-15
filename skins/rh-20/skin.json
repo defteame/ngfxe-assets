@@ -2,7 +2,7 @@
   "schema": "ngfxe.skin/5",
   "id": "rh-20",
   "title": "Nokia 6220",
-  "version": 10,
+  "version": 11,
   "author": "ngfxe",
   "description": "The Nokia 6220 in dark grey (front) and pink (front and back), from Nokia's 2003 press photos, cut out of their white ground.",
   "fits": ["RH-20"],
@@ -366,7 +366,7 @@
           "screens": [
             {
               "display": "main",
-              "rect": [206, 221, 233, 233]
+              "rect": [206, 221, 234, 234]
             }
           ],
           "keys": [

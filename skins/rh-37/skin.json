@@ -2,7 +2,7 @@
   "schema": "ngfxe.skin/5",
   "id": "rh-37",
   "title": "Nokia 3220",
-  "version": 7,
+  "version": 8,
   "author": "ngfxe",
   "description": "The Nokia 3220 in its blue and red covers (front), in the red Fun Shell (front and back) and with the NFC Shell (a rendering's front, in the standard blue cover, and the shell's back and left side). Its pictures are Nokia's press photos of 2004 and the NFC trial's renderings of 2005, cut out of their white ground.",
   "fits": ["RH-37"],
@@ -1856,7 +1856,7 @@
           "screens": [
             {
               "display": "main",
-              "rect": [278, 281, 320, 318]
+              "rect": [278, 281, 320, 319]
             }
           ],
           "keys": [
@@ -2649,7 +2649,7 @@
           "screens": [
             {
               "display": "main",
-              "rect": [278, 299, 311, 309]
+              "rect": [278, 299, 311, 311]
             }
           ],
           "keys": [
