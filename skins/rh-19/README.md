@@ -20,7 +20,7 @@ The JPEG's colours are CMYK, read through the colour profile it embeds.
 
 | | Manifest | Measured |
 |---|---|---|
-| Screen | `[252, 469, 494, 494]` (x, y, width, height) | the display's 128 × 128 pixels on the cutout, 3.86 picture pixels each, rounded outward \[C\] |
+| Screen | `[252, 469, 494, 495]` (x, y, width, height) | the display's whole glass, 130 × 130 pixels on the cutout, 3.8 picture pixels each, rounded outward \[C\] |
 | Frame | `[109, 104, 781, 1836]` | the outline on the cutout (columns 125–873, rows 120–1923) and 16 pixels around it \[S\] |
 | Scale | `17.72` (pixels per mm) | the phone's 1,804 pixels over its published 101.8 mm \[D\] |
 

@@ -22,7 +22,7 @@ originals at hand, `cargo xtask skins check --originals DIR` makes each picture 
 \[C\], \[S\] and \[D\] are ngfxe's
 [evidence tags](https://github.com/defteame/ngfxe/blob/main/CONTRIBUTING.md#evidence-tags).
 
-- **Screen:** the phone's view in phone pixels: on the five colour phones the whole 130 × 130 glass, the firmware's
+- **Screen:** the phone's view in phone pixels: on the colour phones the whole 130 × 130 glass, the firmware's
   128 × 128 picture with a one-pixel border round it. Its rectangle is the glass's edges, the half-way crossings of the
   averaged edge profiles unless a README says otherwise, rounded outward to cover the whole display.
 - **Frame:** the phone's outline and 16 pixels around it \[S\], less where the picture ends.
