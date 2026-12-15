@@ -30,10 +30,10 @@ offers them for download and for print, under "© Nokia", with no terms of their
    colour, and 0.8 pixels inside that \[C\]. On the right side, from row 1215 to row 1395, a dark seam thinner than a
    pixel runs into the ground; there the cut runs up to 1.5 pixels further in. A pixel the cut crosses takes the colour
    of the phone's pixel beside it.
-4. Small flaws were retouched. Two red specks on the right rim, 7 and 3 pixels large and in both photos, and two dark
-   ones of 3 pixels at the silver phone's foot were covered with the phone's own pixels from just beside them. The white
-   highlight on the right shoulder, which meets the white ground, was darkened to its rim's grey; left white it stood as
-   a bright line on a dark page.
+4. Small flaws were retouched. Two red specks on the right rim, 7 and 3 pixels large and in both photos, and eight
+   small dark ones of 2 to 3 pixels on the silver phone's case, seven of them at its foot, were covered with the phone's
+   own pixels from just beside them. The white highlight on the right shoulder, which meets the white ground, was
+   darkened to its rim's grey; left white it stood as a bright line on a dark page.
 5. The screen was replaced by the live one: it was cut out, with one pixel around it, where the photo's own screen still
    shines into the frame.
 
@@ -71,16 +71,18 @@ Each picture places the board's 25 keys, all but the plugs: the two soft keys, t
 press, Send and End, the twelve keypad keys, the two volume keys, the push-to-talk key and the power key. The two
 photos' keypads lie 3 to 5 pixels apart, so each look has outlines of its own.
 
-- Fitted \[C\]: the soft keys, Send and End, 1 to 9, `*` and `#`. The keys at a row's two ends are one shape mirrored
-  in the keypad's plane; 2, 5 and 8 are each their own mirror image.
-- Below the threshold \[C\]: on `graphite` 2, 4 to 9, `*` and `#`, on `silver` the soft keys. Each outline lies within
-  5 pixels of its cap's edge, checked at 3×. A graphite cap is nearly as dark as the gap beside it, with a bright rim a
-  little further in, so part of its outline finds no edge or the rim's. The silver soft keys differ more than their one
-  mirrored shape can follow.
+- Traced on the pictures \[C\]: the soft keys, Send and End, 1 to 9, `*` and `#`. Each side of a cap lies where the
+  brightness, from the dark of the gap inwards, has come up by two fifths of the way to the cap's, looked for at 60
+  places a side. The upright sides are straight lines, the others smooth bows, and the corners are rounded by 7 pixels.
+  ngfxe's fit lay 1 to 2 pixels off these on the whole, but up to 6 inside on the silver phone's outer keys, whose
+  darker flanks it left out, and up to 10 outside on the graphite phone's right ones, whose caps are nearly as dark as
+  the gap. So these outlines are pinned, and the fit leaves them as they are.
+- Read by eye \[S\]: the inner sides of the soft keys, Send and End, where a pale strip lies in the gap beside the
+  stick's plate.
 - By hand \[S\]: 0, whose two lower corners stand out sharply, where the fit cut across them.
 - The stick \[S\]: its square plate is one cap, set by hand, with the button in the middle as its hole, which presses
   the stick (`select`). The plate is cut along the lines between the corners of the two into the four directions.
 - On the rims \[S\]: the volume keys on the left (rows 594–738 and 745–882), the push-to-talk key on the right (rows
-  582–740) and the power key on top (columns 384–540), where the photos show them edge on. Each is widened as far
-  over the ground as over the case for a pointer to hit, so that its middle, where the app draws the key's mark, lies on
-  the key.
+  582–740) and the power key on top (columns 406–518), where the photos show them edge on. The power key's width is
+  taken from Nokia's angled photos. Each is widened as far over the ground as over the case for a pointer to hit, so
+  that its middle, where the app draws the key's mark, lies on the key.
