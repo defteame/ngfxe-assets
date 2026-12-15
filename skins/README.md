@@ -3,15 +3,15 @@
 The built-in skin packages, one folder per phone, named by its type designator in lower case. Each holds a manifest,
 `skin.json` ([`ngfxe.skin/5`](https://github.com/defteame/ngfxe/blob/main/docs/formats/skin.md)), its pictures and a
 README. The manifests and the READMEs are the project's own (MPL-2.0). The pictures are Nokia's, under the terms each
-README quotes, except the 8310's: those are made from a photo of the National Museum of Norway under CC BY 4.0
-([`nhm-7`](nhm-7/README.md); [`NOTICE.md`](../NOTICE.md)).
+README quotes, except those of the 8310's second look: they are made from a photo of the National Museum of Norway under
+CC BY 4.0 ([`nhm-7`](nhm-7/README.md); [`NOTICE.md`](../NOTICE.md)).
 
 ## Pictures
 
 Each of Nokia's pictures is cut out of its original: the Internet Archive's capture byte for byte, or the file inside a
 captured ZIP. The originals are kept unaltered, outside the public repositories; the manifest records each by its
-SHA-256 and pixel size. The 8310's original is a copy of the museum's photo, straightened and set on a plain green
-ground: its README names every step, and the photo as it was fetched is kept beside it.
+SHA-256 and pixel size. The 8310's two originals are worked copies of their photos on a plain green ground: its README
+names every step, and the photos as they were fetched are kept beside them.
 
 `ngfxe skin cutout` makes each picture by its manifest's recipe (`cutout`): by default the white ground made transparent
 (tolerance 8), a 3-pixel edge freed of it and, on a front, the display's glass cut through. A README names any other
