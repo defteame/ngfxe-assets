@@ -23,6 +23,9 @@ EXIF holds the studio's metadata; the cutouts carry none.
 The pink front is cut along an outline, 1.6 pixels inside the photo's edge (`holes`) \[C\]: taken by its colour alone, the
 ground left a dotted light line along the phone's dark rim.
 
+The dark grey front is cut along an outline too, 1.6 pixels inside the photo's edge (`holes`) \[C\], for the same light
+line on its rim.
+
 ## Screens, frames and scales
 
 Each scale is over the phone's published 107 mm \[D\].
