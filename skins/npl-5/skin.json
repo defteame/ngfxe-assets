@@ -30,7 +30,9 @@
               "sha256": "063870df7c05da5bd3a8ab1740b5ba27ad6c3d0c2b863b84935f292af61306f2",
               "size": [924, 2008]
             },
-            "cutout": {}
+            "cutout": {
+              "tolerance": 28
+            }
           },
           "frame": [43, 42, 858, 1925],
           "scale": 17.77,

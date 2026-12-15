@@ -15,10 +15,15 @@ Nokia, 2004. These pictures are intended for press use only. The pictures must n
 
 Nokia's other two pictures of the 5140 are angled and are not used.
 
+The blue front's recipe takes colours within 28 of white as ground (`tolerance`): under the phone's foot, beside the
+connector, the photo's ground turns a light grey, up to 27 from white, which the usual 8 leaves as bright specks.
+
 ## Screens, frames and scales
 
 Each screen's edges are the half-way crossings of the luma on rows and columns across the display \[C\]. Each frame
-reaches up to 16 pixels around the phone \[S\]. Each scale is over the phone's published 106.5 mm \[D\].
+reaches up to 16 pixels around the phone \[S\]. Each scale is over the phone's published 106.5 mm \[D\]. The blue
+front's frame and scale are those of its outline with the specks, 6 rows longer at the foot: they stay, so that the
+phone keeps its place and its size.
 
 | View | Screen (x, y, width, height) | Measured | Frame | Scale (pixels per mm) |
 |---|---|---|---|---|
