@@ -17,7 +17,7 @@
           "side": "front",
           "picture": {
             "file": "blue-front.webp",
-            "credit": "Nokia Design Team, Eero Miettinen, Nokia Oy: Nokia 8310, 2001. Photo: Frode Larsen / The National Museum (Nasjonalmuseet), CC BY 4.0; straightened, its height stretched by 2.8 %, cut out of a larger picture, the screen's window cut out for the live screen",
+            "credit": "Frode Larsen / The National Museum (Nasjonalmuseet), CC BY 4.0. The phone: Nokia 8310, 2001, by Nokia Design Team, Eero Miettinen, Nokia Oy. Changed: straightened, made 2.8 % taller, cut out, the screen's window opened and shaded at its edges",
             "terms": "Creative Commons - Attribution CC-BY: https://creativecommons.org/licenses/by/4.0/",
             "licence": "CC-BY-4.0",
             "sources": [
@@ -105,7 +105,30 @@
                   {"at": [142, 457], "in": [-0.22, 13.34], "out": [0.11, -6.67], "smooth": true},
                   {"at": [142, 437], "in": [-0.19, 6.66], "out": [0.21, -7.67], "smooth": true}
                 ]
-              ]
+              ],
+              "shade": {
+                "top": [
+                  [0, 40],
+                  [12, 33],
+                  [24, 19],
+                  [40, 9],
+                  [60, 3],
+                  [84, 0]
+                ],
+                "right": [
+                  [0, 8],
+                  [20, 4],
+                  [36, 0]
+                ],
+                "left": [
+                  [0, 29],
+                  [6, 22],
+                  [14, 15],
+                  [34, 9],
+                  [60, 4],
+                  [90, 0]
+                ]
+              }
             }
           },
           "frame": [0, 0, 801, 1737],
@@ -779,7 +802,7 @@
               "light": "keypad",
               "lit": {
                 "file": "blue-front-keypad-lit.webp",
-                "credit": "Nokia Design Team, Eero Miettinen, Nokia Oy: Nokia 8310, 2001. Photo: Frode Larsen / The National Museum (Nasjonalmuseet), CC BY 4.0; straightened, its height stretched by 2.8 %, cut out of a larger picture, and the keypad's light added: ngfxe's own, made after Nokia's press photo of the 8310",
+                "credit": "Frode Larsen / The National Museum (Nasjonalmuseet), CC BY 4.0. The phone: Nokia 8310, 2001, by Nokia Design Team, Eero Miettinen, Nokia Oy. Changed: straightened, made 2.8 % taller, cut out, the keypad's light added (ngfxe's own, made after Nokia's press photo of the 8310)",
                 "terms": "Creative Commons - Attribution CC-BY: https://creativecommons.org/licenses/by/4.0/",
                 "licence": "CC-BY-4.0",
                 "sources": [

@@ -11,8 +11,9 @@ before it was cut out, and the keypad's light has a picture of its own.
 
 ## Credit and terms
 
-Credit: Nokia Design Team, Eero Miettinen, Nokia Oy: Nokia 8310, 2001. Photo: Frode Larsen / The National Museum
-(Nasjonalmuseet), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Photo: Frode Larsen / The National Museum (Nasjonalmuseet),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The phone: Nokia 8310, 2001, by Nokia Design Team, Eero
+Miettinen, Nokia Oy. Changed, as [below](#what-was-changed).
 
 The licence stands in the download box on the phone's page, read on 15 December 2026: "Fotolisens: Fri bruk (Creative
 Commons - Attribution CC-BY)", with a link to version 4.0. The museum's
@@ -29,12 +30,31 @@ word on what was changed. Whoever passes these pictures on passes all of that on
    bottom, which is left out.
 4. The cut runs 1.2 pixels inside the photo's edge, so that nothing of the background is left. A pixel the cut crosses
    takes the colour of the phone's pixel beside it.
-5. The screen's window was cut out for the live screen.
+5. The screen was replaced by the live one: its window was cut out, and the frame's shade on the glass laid back over it
+   ([Shade](#shade)).
 
 Nothing was retouched: the small marks on the covers are in the photo.
 
-The prepared picture stands on a plain green ground. It is the `original` the manifest names, and the recipe cuts it out
-(`ground` `#00ff00`, `band` 1) and cuts the window through (`holes`).
+The prepared picture stands on a plain green ground. It is the `original` the manifest names. The recipe cuts it out
+(`ground` `#00ff00`, `band` 1), cuts the window through (`holes`) and lays the shade over it (`shade`).
+
+## Shade
+
+The glass lies a little below the frame, and in the photo the frame throws a shade on it. The cut takes that away with
+the photo's own screen, so the recipe's `shade` lays it over the live one, in plain black. How much light is left on the
+glass, against its middle:
+
+| Pixels from the edge | 3 | 10 | 22 | 40 | 60 | 87 |
+|---|---|---|---|---|---|---|
+| top, in the photo \[C\] | 0.54 | 0.64 | 0.77 | 0.88 | 0.95 | 0.99 |
+| top, under the recipe's shade | 0.62 | 0.66 | 0.79 | 0.91 | 0.97 | 1 |
+| left, in the photo \[C\] | 0.70 | 0.82 | 0.84 | 0.87 | 0.90 | 0.95 |
+| left, under the recipe's shade | 0.75 | 0.81 | 0.87 | 0.92 | 0.96 | 1 |
+
+On the right the photo's glass has 0.93 of the light at the edge and all of it 30 pixels in. At the bottom, between the
+words that stand there, it has 0.98 from 10 pixels up, and the recipe gives no shade. Otherwise it follows the photo, a
+little lighter at the top and the left edge, and it ends sooner on the left, where the photo's light falls off over the
+whole glass. One shade serves for the light off and on \[S\].
 
 ## Light
 
