@@ -20,6 +20,9 @@ must not be altered in any way." The pink pictures' credit, terms and sources ar
 The bank's high-resolution ZIPs were never captured, so these are the largest copies that survive. The pink originals'
 EXIF holds the studio's metadata; the cutouts carry none.
 
+The pink front is cut along an outline, 1.6 pixels inside the photo's edge (`holes`) \[C\]: taken by its colour alone, the
+ground left a dotted light line along the phone's dark rim.
+
 ## Screens, frames and scales
 
 Each scale is over the phone's published 107 mm \[D\].
