@@ -27,6 +27,14 @@ The recipe first reduces the NFC Shell's renderings to 2,048 pixels on the long 
 a phone's browser decodes a picture twice. Its front and back share one rendering of two phones, each with the other
 phone cut through as a hole; the left side has the angled back beside it and the picture's last row cut through.
 
+The NFC Shell's front is cut along an outline, 1.2 pixels inside the rendering's edge (`holes`; `ground` names a colour
+the rendering doesn't hold). Its clear top is as white as the ground, and the cut by colour ate holes into it. There the
+outline follows the faint upper edge that the rendering shows in its full size \[S\].
+
+The phone on that rendering is turned a little, so its screen's glass is no rectangle. The whole glass is cut out (the
+last of the `holes`) \[C\], the live display lies square in its middle, and the strips of glass beside it, up to 11
+pixels wide on the left and 15 on the right, are black (`shade`) \[S\]; the front's credit says so.
+
 ## Screens, frames and scales
 
 Each frame reaches up to 16 pixels around the phone \[S\]. Each scale is over the phone's published 104.5 mm \[D\].
@@ -37,7 +45,7 @@ Each frame reaches up to 16 pixels around the phone \[S\]. Each scale is over th
 | red front | `[278, 281, 320, 319]` | the glass's edges at 278.46, 597.37, 281.28, 598.81: 2.45 photo pixels a phone pixel, and one more row below, where the photo's screen still shows \[C\] | `[143, 1, 591, 1226]` | `11.44` (1,195 pixels) |
 | fun-shell-red front | `[278, 299, 311, 311]` | the blue front's, mapped by the affine that aligns the two pictures' outlines (the shell's screen shows a light message) \[D\], and two more rows below, up to the light message's end \[C\] | `[148, 25, 574, 1192]` | `11.1` (1,160 pixels) |
 | fun-shell-red back | — | — | `[148, 21, 575, 1201]` | `11.19` (1,169 pixels) |
-| nfc-shell front | `[1368, 395, 385, 390]` | the rendered screen's white area, 664 × 674 pixels on the full rendering, scaled to the reduced picture \[C\] | `[1215, 77, 668, 1389]` | `13.11` (1,370.5 pixels) |
+| nfc-shell front | `[1367, 396, 388, 390]` | set by eye in the middle of the rendering's glass, which is turned a little; beside it the glass is black \[S\] | `[1215, 77, 668, 1389]` | `13.11` (1,370.5 pixels) |
 | nfc-shell back | — | — | `[147, 74, 676, 1423]` | `13.44` (1,404.5 pixels) |
 | nfc-shell left | — | — | `[987, 86, 429, 1861]` | `17.64` (1,843 pixels) |
 
