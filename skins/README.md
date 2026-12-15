@@ -2,20 +2,26 @@
 
 The built-in skin packages, one folder per phone, named by its type designator in lower case. Each holds a manifest,
 `skin.json` ([`ngfxe.skin/5`](https://github.com/defteame/ngfxe/blob/main/docs/formats/skin.md)), its pictures and a
-README. The manifests and the READMEs are the project's own (MPL-2.0); the pictures are Nokia's, under the terms each
-README quotes ([`NOTICE.md`](../NOTICE.md)).
+README. The manifests and the READMEs are the project's own (MPL-2.0). The pictures are Nokia's, under the terms each
+README quotes, except the 8310's: those are made from a photo of the National Museum of Norway under CC BY 4.0
+([`nhm-7`](nhm-7/README.md); [`NOTICE.md`](../NOTICE.md)).
 
 ## Pictures
 
-Each picture is cut out of a Nokia original: the Internet Archive's capture byte for byte, or the file inside a captured
-ZIP. The originals are kept unaltered, outside the public repositories; the manifest records each by its SHA-256 and
-pixel size.
+Each of Nokia's pictures is cut out of its original: the Internet Archive's capture byte for byte, or the file inside a
+captured ZIP. The originals are kept unaltered, outside the public repositories; the manifest records each by its
+SHA-256 and pixel size. The 8310's original is a copy of the museum's photo, straightened and set on a plain green
+ground: its README names every step, and the photo as it was fetched is kept beside it.
 
 `ngfxe skin cutout` makes each picture by its manifest's recipe (`cutout`): by default the white ground made transparent
 (tolerance 8), a 3-pixel edge freed of it and, on a front, the display's glass cut through. A README names any other
 step. The picture is a lossless WebP with an alpha channel, at most 4,096 pixels long, optimised losslessly. With the
 originals at hand, `cargo xtask skins check --originals DIR` makes each picture again and compares it pixel for pixel
 ([ngfxe's rule for cutouts](https://github.com/defteame/ngfxe/blob/main/docs/decisions.md#skin-cutouts)).
+
+A light can have a picture of its own (`lit`, named `<look>-<view>-<light>-lit.webp`): the view's picture with that
+light on, the same size, transparent wherever the light changes nothing. The apps fade it in as the light comes on. The
+8310's keypad has one.
 
 ## Measurements
 
@@ -24,7 +30,8 @@ originals at hand, `cargo xtask skins check --originals DIR` makes each picture 
 
 - **Screen:** the phone's view in phone pixels: on the colour phones the whole 130 × 130 glass, the firmware's
   128 × 128 picture with a one-pixel border round it. Its rectangle is the glass's edges, the half-way crossings of the
-  averaged edge profiles unless a README says otherwise, rounded outward to cover the whole display.
+  averaged edge profiles unless a README says otherwise, rounded outward to cover the whole display. On the 8310 it is
+  the 84 × 48 cells alone; the glass around them shows through a window cut a little wider (`holes`).
 - **Frame:** the phone's outline and 16 pixels around it \[S\], less where the picture ends.
 - **Scale:** pixels per millimetre, the phone's length on the picture over its published length \[D\], so the views of a
   look stand at one size.

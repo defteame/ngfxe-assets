@@ -6,21 +6,23 @@
 interoperability, so that ngfxe can show the phones it emulates and the phones in its product catalog, play its
 built-in sounds and run the software Nokia's accessories brought into those phones.
 [`ATTRIBUTION.tsv`](ATTRIBUTION.tsv) has a row for each such file: its rights holder, credit, source, date read (empty
-for a skin picture: the capture date in its archive address says when), terms and what the project did to it.
+for a skin picture: the capture date in its archive address, or its README, says when), terms and what the project did
+to it.
 
 | Files | Whose, and on what terms | What the project did |
 |---|---|---|
-| `skins/*/*.webp` | Nokia's pictures of its phones, credited "Nokia press image", from Nokia's press sites and press kits. Their terms, as the manifests record them, under the heading "Press Use Only": *"These pictures are intended for press use only. The pictures must not be altered in any way."* Each skin's README quotes them in full. The exceptions are the NFC Shell's three renderings (`skins/rh-37/nfc-shell-*.webp`), whose press kit was archived without the page that would have given its terms, and the 3100's front (`skins/rh-19/blue-front.webp`), whose press kit's page gave no terms of its own: their terms are not known | cut each phone out of its background into a lossless WebP with an alpha channel, the screen's glass cut through; five reduced to 2,048 pixels on their long edge. The originals are kept unaltered, outside the public repositories |
+| `skins/*/*.webp`, but for `skins/nhm-7/` | Nokia's pictures of its phones, credited "Nokia press image", from Nokia's press sites and press kits. Their terms, as the manifests record them, under the heading "Press Use Only": *"These pictures are intended for press use only. The pictures must not be altered in any way."* Each skin's README quotes them in full. The exceptions are the NFC Shell's three renderings (`skins/rh-37/nfc-shell-*.webp`), whose press kit was archived without the page that would have given its terms, and the 3100's front (`skins/rh-19/blue-front.webp`), whose press kit's page gave no terms of its own: their terms are not known | cut each phone out of its background into a lossless WebP with an alpha channel, the screen's glass cut through; five reduced to 2,048 pixels on their long edge. The originals are kept unaltered, outside the public repositories |
+| `skins/nhm-7/*.webp` | the National Museum of Norway's photo of a Nokia 8310, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): "Nokia Design Team, Eero Miettinen, Nokia Oy: Nokia 8310, 2001. Photo: Frode Larsen / The National Museum (Nasjonalmuseet)". **Whoever passes these pictures on passes the credit, the licence's link and the list of changes on with them** | straightened, its height stretched by 2.8 %, cut out of a larger picture, the screen's window cut out for the live screen. `blue-front-keypad-lit.webp` has the keypad's light added: ngfxe's own, made after Nokia's press photo of the 8310 ([`skins/nhm-7/README.md`](skins/nhm-7/README.md)) |
 | `product-catalog/*/*/*.webp` | Nokia's press photos and pictures from Nokia's websites. Where the page that offered a picture was captured with Nokia's terms, its row gives them: the press photo bank's pages say *"These pictures are intended for press use only. The pictures must not be altered in any way."* ("media use" on its later pages). The other rows say no terms were recorded, except two pictures from the NFC Shell's press kit, whose terms are not known | a display copy of each (WebP, at most 1,200 pixels on its long edge), nothing else. The originals are kept outside the public repositories |
 | the music in `sounds/` | three pieces by Kevin MacLeod (incompetech.com), under CC BY 4.0: "Monkeys Spinning Monkeys", "Sneaky Snitch" and "Scheming Weasel (faster version)", each credited with its source and changes in [`sounds/CREDITS.md`](sounds/CREDITS.md). **Whoever passes the sounds on passes that file with them** | cut, faded, levelled, resampled and coded as Ogg Opus and a call's speech frames, file by file as `sounds/CREDITS.md` says |
 | `device-content/*/*/apps/*/original/`, `device-content/*/*/memory/` | the software of Nokia's accessories as Nokia distributed it (each file's vendor is in its row); no terms recorded | nothing: archived byte for byte |
 
 **Why Nokia's pictures are here.** Nokia offered its press pictures for press use, unaltered. ngfxe is not the press;
-each skin picture is a cut-out, four also reduced, and each product catalog picture is a display copy in another format.
-They are published so that ngfxe shows each phone as Nokia showed it; the pages that offered them survive only in the
-Internet Archive. Each is credited to Nokia with its sources, its terms (or that they are not known or not recorded) and
-what was done to it, and no rights are claimed or granted in it. A rights holder can have one removed at once: see
-[Takedown](#takedown).
+each skin picture of Nokia's is a cut-out, five also reduced, and each product catalog picture is a display copy in
+another format. They are published so that ngfxe shows each phone as Nokia showed it; the pages that offered them
+survive only in the Internet Archive. Each is credited to Nokia with its sources, its terms (or that they are not known
+or not recorded) and what was done to it, and no rights are claimed or granted in it. A rights holder can have one
+removed at once: see [Takedown](#takedown).
 
 The other sounds in `sounds/` were generated by ngfxe and are dedicated to the public domain under CC0 1.0. Every other
 file is the project's own, under the Mozilla Public License 2.0 ([`LICENSE`](LICENSE)): the manifests (`skin.json`), the
