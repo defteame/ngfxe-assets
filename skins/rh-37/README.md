@@ -19,6 +19,10 @@ Four looks: `blue`, the product's default (`rh-37/blue`); `red`; `fun-shell-red`
 them on its 3220 page: "Press Use Only. Copyright © Nokia, 2004. These pictures are intended for press use only. The
 pictures must not be altered in any way."
 
+The blue front is cut along an outline, 1 pixel inside the photo's edge (`holes`) \[C\]: its cover is as white as the
+photo's ground, and the cut by colour left stairs on its top and light specks at its foot. At the foot the outline runs
+straight over a small tab \[S\].
+
 The NFC Shell's three pictures are Nokia's renderings, not photographs, from the NFC trial's press kit of 2005, credited
 "Nokia press image, 2005": their JPEGs were written on 21 January 2005 \[C: each original's EXIF `DateTime`\]. The kit's
 index page was not archived, so their terms are not known.
