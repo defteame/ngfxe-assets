@@ -41,20 +41,22 @@ The prepared picture stands on a plain green ground. It is the `original` the ma
 ## Shade
 
 The glass lies a little below the frame, and in the photo the frame throws a shade on it. The cut takes that away with
-the photo's own screen, so the recipe's `shade` lays it over the live one, in plain black. How much light is left on the
-glass, against its middle:
+the photo's own screen, so the recipe's `shade` lays one over the live screen, in plain black. It is lighter than the
+photo's on purpose: the glass still lies under its frame, and the screen stays bright up to its edges. How much light is
+left on the glass, against its middle:
 
 | Pixels from the edge | 3 | 10 | 22 | 40 | 60 | 87 |
 |---|---|---|---|---|---|---|
 | top, in the photo \[C\] | 0.54 | 0.64 | 0.77 | 0.88 | 0.95 | 0.99 |
-| top, under the recipe's shade | 0.62 | 0.66 | 0.79 | 0.91 | 0.97 | 1 |
+| top, under the recipe's shade | 0.77 | 0.79 | 0.88 | 0.95 | 0.98 | 1 |
 | left, in the photo \[C\] | 0.70 | 0.82 | 0.84 | 0.87 | 0.90 | 0.95 |
-| left, under the recipe's shade | 0.75 | 0.81 | 0.87 | 0.92 | 0.96 | 1 |
+| left, under the recipe's shade | 0.85 | 0.89 | 0.93 | 0.96 | 0.98 | 1 |
 
-On the right the photo's glass has 0.93 of the light at the edge and all of it 30 pixels in. At the bottom, between the
-words that stand there, it has 0.98 from 10 pixels up, and the recipe gives no shade. Otherwise it follows the photo, a
-little lighter at the top and the left edge, and it ends sooner on the left, where the photo's light falls off over the
-whole glass. One shade serves for the light off and on \[S\].
+On the right the photo's glass has 0.93 of the light at the edge and all of it 30 pixels in; the recipe leaves 0.96 at
+the edge. At the bottom, between the words that stand there, the photo has 0.98 from 10 pixels up, and the recipe gives
+no shade. At the very edge the shade covers 24 % at the top, 17 % on the left and 5 % on the right. It runs out over the
+photo's distances, but it ends sooner on the left, where the photo's light falls off over the whole glass. One shade
+serves for the light off and on \[S\].
 
 ## Light
 
