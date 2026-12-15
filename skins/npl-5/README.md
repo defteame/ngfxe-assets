@@ -17,6 +17,7 @@ Nokia's other two pictures of the 5140 are angled and are not used.
 
 The blue front's recipe takes colours within 28 of white as ground (`tolerance`): under the phone's foot, beside the
 connector, the photo's ground turns a light grey, up to 27 from white, which the usual 8 leaves as bright specks.
+The red front's recipe cuts one such speck away beside the foot's left corner (`holes`).
 
 ## Screens, frames and scales
 
