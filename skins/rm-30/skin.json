@@ -17,7 +17,7 @@
           "side": "front",
           "picture": {
             "file": "graphite-front.webp",
-            "credit": "Nokia press image, 2004. Changed: reduced, cut out, a red speck on the rim and a highlight on the right shoulder retouched",
+            "credit": "Nokia press image, 2004. Changed: reduced, cut out, small specks and a highlight on the right shoulder retouched",
             "terms": "Not known: Nokia Switzerland's press photo archive offered the pictures for download and for print under its copyright line, with no terms of their own",
             "sources": [
               {
@@ -27,7 +27,7 @@
             ],
             "original": {
               "file": "graphite-front-original.png",
-              "sha256": "cf56f884d2e308c4dbc37465112fae1bfaa93b225458e9ad358522db9e7522d3",
+              "sha256": "0b53a401dfc5e032d633920225e3bf134f1c2f3c74acb1cad16521aeac31d2be",
               "size": [949, 2048]
             },
             "cutout": {
@@ -768,7 +768,7 @@
           "side": "front",
           "picture": {
             "file": "silver-front.webp",
-            "credit": "Nokia press image, 2004. Changed: reduced, cut out, a red speck on the rim and a highlight on the right shoulder retouched",
+            "credit": "Nokia press image, 2004. Changed: reduced, cut out, small specks and a highlight on the right shoulder retouched",
             "terms": "Not known: Nokia Switzerland's press photo archive offered the pictures for download and for print under its copyright line, with no terms of their own",
             "sources": [
               {
@@ -778,7 +778,7 @@
             ],
             "original": {
               "file": "silver-front-original.png",
-              "sha256": "07ba9c4416952b62e789fea2aab69a69ca31a57eaefef5afe91c28ad3a9eebf2",
+              "sha256": "916a098bce6fa567070af134585246b2d6533e5d5d91ba8b43b1c2e54b40e1be",
               "size": [949, 2048]
             },
             "cutout": {

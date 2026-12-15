@@ -30,9 +30,10 @@ offers them for download and for print, under "© Nokia", with no terms of their
    colour, and 0.8 pixels inside that \[C\]. On the right side, from row 1215 to row 1395, a dark seam thinner than a
    pixel runs into the ground; there the cut runs up to 1.5 pixels further in. A pixel the cut crosses takes the colour
    of the phone's pixel beside it.
-4. Two spots were retouched. A red speck on the right rim, 7 pixels large and in both photos, was covered with the
-   rim's own pixels from just above it. The white highlight on the right shoulder, which meets the white ground, was
-   darkened to its rim's grey; left white it stood as a bright line on a dark page.
+4. Small flaws were retouched. Two red specks on the right rim, 7 and 3 pixels large and in both photos, and two dark
+   ones of 3 pixels at the silver phone's foot were covered with the phone's own pixels from just beside them. The white
+   highlight on the right shoulder, which meets the white ground, was darkened to its rim's grey; left white it stood as
+   a bright line on a dark page.
 5. The screen was replaced by the live one: it was cut out, with one pixel around it, where the photo's own screen still
    shines into the frame.
 
