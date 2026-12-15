@@ -81,5 +81,6 @@ photos' keypads lie 3 to 5 pixels apart, so each look has outlines of its own.
 - The stick \[S\]: its square plate is one cap, set by hand, with the button in the middle as its hole, which presses
   the stick (`select`). The plate is cut along the lines between the corners of the two into the four directions.
 - On the rims \[S\]: the volume keys on the left (rows 594–738 and 745–882), the push-to-talk key on the right (rows
-  582–740) and the power key on top (columns 384–540), where the photos show them edge on. Each is widened over the
-  ground and the case for a pointer to hit.
+  582–740) and the power key on top (columns 384–540), where the photos show them edge on. Each is widened as far
+  over the ground as over the case for a pointer to hit, so that its middle, where the app draws the key's mark, lies on
+  the key.
