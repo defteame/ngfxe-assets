@@ -83,7 +83,8 @@ keypad keys, the two volume keys and the power key. Every outline is set by hand
 
 - Scroll keys: one cap, cut across its waist into its two keys.
 - Volume keys \[C\]: on the left edge over rows 165–467, the upper one `volup` and the lower one `voldown` (the user's
-  guide, p. 18 \[D\]), each widened about 20 pixels out over the ground and 16 in.
+  guide, p. 18 \[D\]), each widened about 20 pixels out over the ground and 16 in. The long edges keep the key's own
+  slant, so the mark an app draws in the middle between them lies on the key.
 - Power key \[D\]: on the top towards the right-hand end, as the drawing in the user's guide shows it (p. 18); the photo
-  shows no more than the rim there. Its target is on the rim over x 538–653, the drawn key and some 13 pixels either
-  side.
+  shows no more than the rim there. Its target is on the rim over x 540–651, the drawn key and some 10 pixels either
+  side, with upright ends, again for the mark.
