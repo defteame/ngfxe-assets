@@ -60,7 +60,7 @@ directions of the pad below it, the twelve keypad keys and the power key.
   and its mirror image, the pad's from its right half. The picture is not quite symmetric: the outer pieces
   meet the middle ones differently on its two sides. So a left key's inner corner lies up to about 2 mm from where the
   picture shows it.
-- The power key is C's outline mirrored about the same line \[S\]: a key of that name keeps the place it is given.
+- The power key is the clear key's outline mirrored about the same line \[S\]: a key of that name keeps the place it is given.
 - Below the threshold \[C\]: the pieces of 1 and 4, 2 and 5, 3 and 6, and 8 and 0. Each outline lies on its cap's edge
   or its partner's mirror image, checked at 3×. Where an outer piece meets the middle one, the edge the fit finds is the
   middle piece's rim, and the printed keys' edges are soft.
