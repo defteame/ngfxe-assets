@@ -1,0 +1,9 @@
+# The test media's record, read by ngfxe's guard and its `cargo xtask assets attribution`: each file the project made,
+# its size and SHA-256, its licence (the project's own: MPL-2.0), and the line of README.md whose command makes it again.
+file	bytes	sha256	licence	recipe
+rt-2048x1536.jpg	205101	e05086013e3cbf520842aa8c568bbee950720f6e47b8e34f839448b2d266608d	MPL-2.0	README.md:28
+rt-3264x2448.jpg	444646	32656718b66535ff19a099916904ba8d02d78c4f650980a8206679e8862fd653	MPL-2.0	README.md:28
+rt-tone.mp3	128731	8c3035135f6d8d7b06e521354457407e199da67239a952b0a79379ebf9e7cc87	MPL-2.0	README.md:33
+rt-tone.aac	98761	3b3042859c6587a776e7b127fc806148c84b58b572561c25ebf3995dd3abfb27	MPL-2.0	README.md:34
+rt-h263-qcif30.3gp	815104	cb7f5edb53f5ee809f483e413e07cb794534dc84ea88f9ebe339dafa474ae859	MPL-2.0	README.md:39
+rt-mp4v-qcif30.3gp	815058	826b7358efa7a13aed579c47db103a8a25f558ce9907ccfa43e3dc43eb723df0	MPL-2.0	README.md:39

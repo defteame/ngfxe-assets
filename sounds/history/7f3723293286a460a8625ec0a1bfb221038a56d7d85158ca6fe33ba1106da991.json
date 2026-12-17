@@ -1,0 +1,813 @@
+{
+  "schema": "ngfxe.sounds/1",
+  "about": "The emulator’s built-in sounds: the FM radio’s five stations, what a call’s far end plays and the microphone’s sound when none is chosen — three pieces of Kevin MacLeod’s music and test patterns the project makes. Each file’s licence is its piece’s, never the code’s.",
+  "rules": [
+    "sound-set",
+    "sound-licences",
+    "music-set"
+  ],
+  "pieces": [
+    {
+      "id": "monkeys-spinning-monkeys",
+      "title": "Monkeys Spinning Monkeys",
+      "author": "Kevin MacLeod",
+      "work": "",
+      "isrc": "USUAN1400011",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "licence": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "words": "Licensed under Creative Commons: By Attribution 4.0 License",
+        "where": "worldwide",
+        "read": "2026-10-24"
+      },
+      "credit": [
+        "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)",
+        "Licensed under Creative Commons: By Attribution 4.0 License",
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "alternate": "\"Go to the Picnic\" (Loyalty Freak Music, CC0)",
+      "source": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+        "fetched": "2026-10-24",
+        "bytes": 5005207,
+        "sha256": "a5bb345c23849ad0786aa0bc5157a9f2d4039660fe00282e55754d475f36dc14",
+        "decoded": {
+          "by": "ffmpeg 8.1.1",
+          "rate": 44100,
+          "channels": 2,
+          "samples": 5515776,
+          "sha256": "2d2306887f7f5cbeefd44a3cab731e989f87a49b60b492b10bc71f8544737234"
+        }
+      },
+      "made": ""
+    },
+    {
+      "id": "sneaky-snitch",
+      "title": "Sneaky Snitch",
+      "author": "Kevin MacLeod",
+      "work": "",
+      "isrc": "USUAN1100772",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "licence": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "words": "Licensed under Creative Commons: By Attribution 4.0 License",
+        "where": "worldwide",
+        "read": "2026-10-24"
+      },
+      "credit": [
+        "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com)",
+        "Licensed under Creative Commons: By Attribution 4.0 License",
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "alternate": "\"Together we are stronger\" (Komiku, CC0)",
+      "source": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+        "fetched": "2026-10-24",
+        "bytes": 5466943,
+        "sha256": "db1710333d68a215277f77e4e17e1a64bf4ed38f87c70f8d0f56b16b6aa4f884",
+        "decoded": {
+          "by": "ffmpeg 8.1.1",
+          "rate": 44100,
+          "channels": 2,
+          "samples": 6024960,
+          "sha256": "2d6052ff2c8687af19391cff74e8151dbec947f60a101c57cb598a61bdde37d5"
+        }
+      },
+      "made": ""
+    },
+    {
+      "id": "scheming-weasel-faster",
+      "title": "Scheming Weasel (faster version)",
+      "author": "Kevin MacLeod",
+      "work": "",
+      "isrc": "USUAN1100085",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100085",
+      "licence": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "words": "Licensed under Creative Commons: By Attribution 4.0 License",
+        "where": "worldwide",
+        "read": "2026-10-24"
+      },
+      "credit": [
+        "\"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com)",
+        "Licensed under Creative Commons: By Attribution 4.0 License",
+        "http://creativecommons.org/licenses/by/4.0/"
+      ],
+      "alternate": "\"Together we are stronger\" (Komiku, CC0)",
+      "source": {
+        "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Scheming%20Weasel%20faster.mp3",
+        "fetched": "2026-10-24",
+        "bytes": 3664410,
+        "sha256": "f2f20d0737560a2dec0d82119810757326b1eec7eae211f2d3e056e9754834a9",
+        "decoded": {
+          "by": "ffmpeg 8.1.1",
+          "rate": 44100,
+          "channels": 2,
+          "samples": 3930624,
+          "sha256": "5d9b36b0a68592e9cba0248eef013c9977b08317c46b056fce1ff161d01eeaa9"
+        }
+      },
+      "made": ""
+    },
+    {
+      "id": "echo-cue",
+      "title": "The echo test’s cue",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-10-24"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "two rising tones, 600 Hz for 250 ms and 900 Hz for 250 ms, 50 ms apart, each with 10 ms ramps, then quiet to one second"
+    },
+    {
+      "id": "test-tones",
+      "title": "Test tones",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "a line-up tone of 1 kHz for 4 s, then six tones an octave apart from 125 Hz to 4 kHz, 750 ms each a second apart, up and then down; quiet to 17 s"
+    },
+    {
+      "id": "slow-sweep",
+      "title": "Slow sweep",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "a logarithmic sweep from 100 Hz to 7 kHz over 14 s and back down over 14 s, then a second of quiet"
+    },
+    {
+      "id": "arpeggio",
+      "title": "Arpeggio",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "the chords of C, F, G and C major broken into plain tones from C5, up and back, each note 220 ms a quarter-second apart, then the top C for 500 ms; quiet to 9 s"
+    },
+    {
+      "id": "glide",
+      "title": "Glide",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "a logarithmic sweep across the telephone’s band, 300 Hz to 3.4 kHz over 1.5 s and back over 1.5 s, then half a second of quiet, three times"
+    },
+    {
+      "id": "keypad-tones",
+      "title": "Keypad tones",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "the keypad’s dual tones (ITU-T Q.23) of the digits 1 to 9 and 0, 150 ms each a quarter-second apart, then 0 and 9 down to 1; quiet to 6 s"
+    },
+    {
+      "id": "counting-pips",
+      "title": "Counting pips",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "pips of 1 kHz, 100 ms on and 100 ms off, in groups of one to five 600 ms apart, then a pip of 1.5 kHz for 400 ms; quiet to 6.5 s"
+    },
+    {
+      "id": "test-phrase",
+      "title": "Test phrase",
+      "author": "ngfxe",
+      "work": "",
+      "isrc": "",
+      "page": "",
+      "licence": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "words": "Dedicated to the public domain under CC0 1.0 by the project that made it",
+        "where": "worldwide",
+        "read": "2026-11-01"
+      },
+      "credit": [],
+      "alternate": "",
+      "source": null,
+      "made": "two phrases of plain tones (G4 A4 C5 D5 E5 D5 C5 A4, then C5 D5 E5 G5 E5 D5 C5 G4), each note 300 ms in 350 ms, 400 ms apart, then C5 for 600 ms; quiet to 7.5 s"
+    }
+  ],
+  "items": [
+    {
+      "id": "radio/monkeys-spinning-monkeys",
+      "piece": "monkeys-spinning-monkeys",
+      "use": "the station on 87.5 MHz",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 48000,
+        "channels": 2,
+        "rms_dbfs": -20,
+        "peak_dbfs": -1,
+        "bitrate": 48000,
+        "music": true,
+        "frames": []
+      },
+      "changes": "The whole piece; level set (RMS −20 dBFS, peaks under −1 dBFS); stereo, 48000 Hz; Opus at 48 kbit/s.",
+      "file": "radio/monkeys-spinning-monkeys.opus",
+      "bytes": 766951,
+      "sha256": "1ac545b153a4ea72cb3e989f7f560e6fba07be12235b8b4ac46ceb513c71f6e8",
+      "forms": [
+        {
+          "rate": 16000,
+          "channels": 1,
+          "samples": 2001188,
+          "sha256": "c86b2adb03531b02b456d5407bad8f6038ffc242aec06926d5a43c9d83eed821"
+        }
+      ],
+      "frames": []
+    },
+    {
+      "id": "radio/sneaky-snitch",
+      "piece": "sneaky-snitch",
+      "use": "the station on 91.5 MHz",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 48000,
+        "channels": 2,
+        "rms_dbfs": -20,
+        "peak_dbfs": -1,
+        "bitrate": 48000,
+        "music": true,
+        "frames": []
+      },
+      "changes": "The whole piece; level set (RMS −20 dBFS, peaks under −1 dBFS); stereo, 48000 Hz; Opus at 48 kbit/s.",
+      "file": "radio/sneaky-snitch.opus",
+      "bytes": 826134,
+      "sha256": "4bb3cb1512cb21c37d87cc12046d2c64d7858b6ce48c0b854ba762507daa1463",
+      "forms": [
+        {
+          "rate": 16000,
+          "channels": 1,
+          "samples": 2185926,
+          "sha256": "d256ca38d83f9963a8d8fc6a4e8ae7f41beb216ca48d73eb63e902667cbf165a"
+        }
+      ],
+      "frames": []
+    },
+    {
+      "id": "radio/scheming-weasel-faster",
+      "piece": "scheming-weasel-faster",
+      "use": "the station on 95.8 MHz",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 48000,
+        "channels": 2,
+        "rms_dbfs": -20,
+        "peak_dbfs": -1,
+        "bitrate": 48000,
+        "music": true,
+        "frames": []
+      },
+      "changes": "The whole piece; level set (RMS −20 dBFS, peaks under −1 dBFS); stereo, 48000 Hz; Opus at 48 kbit/s.",
+      "file": "radio/scheming-weasel-faster.opus",
+      "bytes": 541459,
+      "sha256": "cda6d544c26991b58e363b14d37ce92c6cb2224ff08d68901960b8297669b424",
+      "forms": [
+        {
+          "rate": 16000,
+          "channels": 1,
+          "samples": 1426077,
+          "sha256": "76f90217720fe75cb39947668db2df90ae104a7a051455d8f285d917e8412c66"
+        }
+      ],
+      "frames": []
+    },
+    {
+      "id": "radio/test-tones",
+      "piece": "test-tones",
+      "use": "the station on 100.1 MHz",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 16000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 24000,
+        "music": true,
+        "frames": []
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 16000 Hz; Opus at 24 kbit/s.",
+      "file": "radio/test-tones.opus",
+      "bytes": 44075,
+      "sha256": "d9c36a0422e24ca3d2a85dd92e5ecb00841f4bf7142315b1db47c4b272f7c340",
+      "forms": [
+        {
+          "rate": 16000,
+          "channels": 1,
+          "samples": 272000,
+          "sha256": "729de7ccd28d1548877abed9172889f8be42907b9ba4f40cdc7a3d6d30c7e5ae"
+        }
+      ],
+      "frames": []
+    },
+    {
+      "id": "radio/slow-sweep",
+      "piece": "slow-sweep",
+      "use": "the station on 103.7 MHz",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 16000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 24000,
+        "music": true,
+        "frames": []
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 16000 Hz; Opus at 24 kbit/s.",
+      "file": "radio/slow-sweep.opus",
+      "bytes": 88271,
+      "sha256": "0f9c90d8e2745e134db3140770bc1520b4361c69fe5a63b6c27a77890756daa3",
+      "forms": [
+        {
+          "rate": 16000,
+          "channels": 1,
+          "samples": 464000,
+          "sha256": "898e42b7d4c7e019166b4b99d9de582d009be4a8e3041abe6919ae98adea1bdd"
+        }
+      ],
+      "frames": []
+    },
+    {
+      "id": "calls/scheming-weasel-faster",
+      "piece": "scheming-weasel-faster",
+      "use": "a call to 555 0102: music on hold",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -20,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "The whole piece; level set (RMS −20 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/scheming-weasel-faster.opus",
+      "bytes": 180683,
+      "sha256": "15fe780b6612993d70ef60d48f0146ebd9328e03c496eb46d8a5ecb0635ef784",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 713039,
+          "sha256": "3997aeafb94269c25c91cb1a927255472745ed6973f146740650443e5fff6c4e"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/scheming-weasel-faster.fr.frames",
+          "bytes": 147081,
+          "sha256": "cbc527de0aaa496fcc0dacc68e3b98c43c48820e1bda8ea61c2ad43bf033a3f0",
+          "count": 4457,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/scheming-weasel-faster.amr122.frames",
+          "bytes": 138167,
+          "sha256": "09a9028455798cdab5664ab5eb0dd9bb9d1e3fb6945eb5bbda7a54fbf43de5c9",
+          "count": 4457,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "calls/arpeggio",
+      "piece": "arpeggio",
+      "use": "a call to or from a number ending 4 or 9",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/arpeggio.opus",
+      "bytes": 10751,
+      "sha256": "862a385ecab678546833cec98508dc584090aac9ddc51819080074c192e2b778",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 72000,
+          "sha256": "37910b12963c5ed5972ac319a122f3d15937ad10d5f266d80dde28258852c5e6"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/arpeggio.fr.frames",
+          "bytes": 14850,
+          "sha256": "4c8df487b42c291d544238334babda9a7d3b224c3ad8ecc4c9b2f699dfe3af69",
+          "count": 450,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/arpeggio.amr122.frames",
+          "bytes": 13981,
+          "sha256": "54f6de12c3d3af54d255520120fcb06e0676e28fd2e50f308cb756d33e0fac66",
+          "count": 451,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "calls/glide",
+      "piece": "glide",
+      "use": "a call to or from a number ending 5 or 0",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/glide.opus",
+      "bytes": 15103,
+      "sha256": "5acd8e60717a55c079894f86e029e1257c5f4a8babda77fef07207d1b96fa5aa",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 84000,
+          "sha256": "84a9f2a07d1799e8beeab9a6e1fe27b800457b955de88e26c4c61f29e7ef28c1"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/glide.fr.frames",
+          "bytes": 17325,
+          "sha256": "067df668f5cb69a333e115603b50a630d36fc37004a4920bc4358b20816c64f1",
+          "count": 525,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/glide.amr122.frames",
+          "bytes": 16306,
+          "sha256": "c99d16cc1aa96b992b2f42c4bfbb2ea8e6be77b341b4e7b75c1ba7bd6ee684db",
+          "count": 526,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "calls/keypad-tones",
+      "piece": "keypad-tones",
+      "use": "a call to or from a number ending 6 or 1",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/keypad-tones.opus",
+      "bytes": 7898,
+      "sha256": "a126596ccedf8a9b36030153bd8a060eea00a712c953c566a16b744ad4be9937",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 48000,
+          "sha256": "de8eb1f8b873a187d253a94f29692d160bb826da960aba2f2319504aba2de812"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/keypad-tones.fr.frames",
+          "bytes": 9900,
+          "sha256": "12436941dae1f1b4811e4f8c0dd1d687d857ab17826bf15821f210e49dfd2e60",
+          "count": 300,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/keypad-tones.amr122.frames",
+          "bytes": 9331,
+          "sha256": "dbc39f5a58fabab008016d2bf8d6954a1a681703bb8ea2ce220b7ad594aec4aa",
+          "count": 301,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "calls/counting-pips",
+      "piece": "counting-pips",
+      "use": "a call to or from a number ending 7 or 2",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/counting-pips.opus",
+      "bytes": 5479,
+      "sha256": "382d9c60e9ffd995a748339b6ea7ab480544a680dd03b43b45de09948495d7be",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 52000,
+          "sha256": "bb467ee18c5ffb5eb52fedc69e3e4ed514a2da0941fd5f4b4b64c611a3a2ffc8"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/counting-pips.fr.frames",
+          "bytes": 10725,
+          "sha256": "b91b0e1808a8a4adaca40e51e783e8a6c9a5a527a34930c847aa6f8f5da17b64",
+          "count": 325,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/counting-pips.amr122.frames",
+          "bytes": 10106,
+          "sha256": "cc392f539fde2b15503363994dfdc4d41077fc0e338fbb5045b22431b3748ac0",
+          "count": 326,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "calls/monkeys-spinning-monkeys",
+      "piece": "monkeys-spinning-monkeys",
+      "use": "a call to or from a number ending 8 or 3",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 40000,
+        "fade_in_ms": 20,
+        "fade_out_ms": 2000,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -20,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "Its first 40 s; faded in over 20 ms; faded out over 2 s; level set (RMS −20 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/monkeys-spinning-monkeys.opus",
+      "bytes": 83130,
+      "sha256": "a343f4471fe660cf63cea8d5b906fff04dbccfcfa17a1987f5489e6c8027041c",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 320000,
+          "sha256": "3a6a9b41c5a80796d2aa8ddf6dee0bf56b25b77431dc32e93a735f1a915fc36a"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/monkeys-spinning-monkeys.fr.frames",
+          "bytes": 66000,
+          "sha256": "280a1d25681e0250c265a7f61092ad8439a61a2428ecda6980bb34f6d823a5f1",
+          "count": 2000,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/monkeys-spinning-monkeys.amr122.frames",
+          "bytes": 62031,
+          "sha256": "c23b8f8ede456408b801931c915dfc171279014e4aac0310be514e7e4c7bc399",
+          "count": 2001,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "calls/echo-cue",
+      "piece": "echo-cue",
+      "use": "a call to 555 0100: the echo test’s cue, before the phone’s own sound comes back",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -24,
+        "peak_dbfs": -1,
+        "bitrate": 16000,
+        "music": false,
+        "frames": [
+          "fr",
+          "amr122"
+        ]
+      },
+      "changes": "Made by the project's tool; level set (RMS −24 dBFS, peaks under −1 dBFS); mono, 8000 Hz; Opus at 16 kbit/s; coded into speech frames (GSM full rate, AMR 12.2 kbit/s).",
+      "file": "calls/echo-cue.opus",
+      "bytes": 1207,
+      "sha256": "5e6637d7fd5d74bb0dc4570718c764b0d3718d10f98d482a695caaba9ac46d34",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 8000,
+          "sha256": "e793095e86e498232344c1c04a5b7546977138b9c49db089fd63588a734b1638"
+        }
+      ],
+      "frames": [
+        {
+          "codec": "fr",
+          "file": "calls/echo-cue.fr.frames",
+          "bytes": 1650,
+          "sha256": "bbe55d6697f510045b2a405242fd30350768b2067796f91c0f231d4b637a4e1e",
+          "count": 50,
+          "by": "ffmpeg 8.1.1 libgsm"
+        },
+        {
+          "codec": "amr122",
+          "file": "calls/echo-cue.amr122.frames",
+          "bytes": 1581,
+          "sha256": "986910688742b03071b119ebeabb2c55aca463f643d0d7d0c59b822b5c01e98f",
+          "count": 51,
+          "by": "ffmpeg 8.1.1 libopencore_amrnb"
+        }
+      ]
+    },
+    {
+      "id": "mic/test-phrase",
+      "piece": "test-phrase",
+      "use": "the microphone’s sound when none is chosen",
+      "recipe": {
+        "from_ms": 0,
+        "length_ms": 0,
+        "fade_in_ms": 0,
+        "fade_out_ms": 0,
+        "rate": 8000,
+        "channels": 1,
+        "rms_dbfs": -22,
+        "peak_dbfs": -8,
+        "bitrate": 16000,
+        "music": false,
+        "frames": []
+      },
+      "changes": "Made by the project's tool; level set (RMS −22 dBFS, peaks under −8 dBFS); mono, 8000 Hz; Opus at 16 kbit/s.",
+      "file": "mic/test-phrase.opus",
+      "bytes": 7983,
+      "sha256": "86dc3cbbcb4a034aa6a10baac1cebd63e11489988c52e60aa7d36ce6c8a51148",
+      "forms": [
+        {
+          "rate": 8000,
+          "channels": 1,
+          "samples": 60000,
+          "sha256": "f696115a1d9b33da85c566bacb1ce92118cd3017c51210a44b7db5f949ba979b"
+        }
+      ],
+      "frames": []
+    }
+  ]
+}
