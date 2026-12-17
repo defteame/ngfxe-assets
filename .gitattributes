@@ -3,7 +3,6 @@
 * text=auto eol=lf
 *.md   text diff=markdown
 *.json text
-*.toml text
 *.tsv  text
 *.yaml text
 *.webp binary

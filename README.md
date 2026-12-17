@@ -37,7 +37,7 @@ Work from an ngfxe checkout, where this repository is `modules/ngfxe-assets`, an
 |---|---|
 | add or change a skin | the guide [Adding a skin](https://github.com/defteame/ngfxe/blob/main/docs/guide/adding-a-skin.md), then `cargo xtask skins check` |
 | make the sounds again | `cargo xtask sounds build --sources DIR`, then `cargo xtask sounds check` |
-| add device content | its folder, records and rows of `catalogue.tsv`, as [`device-content/README.md`](device-content/README.md) says |
+| add device content | its folder and records, as [`device-content/README.md`](device-content/README.md) says |
 | add or change a product catalog picture | the picture here and its record in `src/product-catalog/data/`, then `cargo xtask catalog check` |
 | take down a product catalog picture | `cargo xtask catalog withdraw <picture>` |
 | after any of these | `cargo xtask assets attribution`, then `cargo xtask validate` |
