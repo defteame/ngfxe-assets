@@ -54,9 +54,12 @@ for byte.
    at its foot) \[C\]. Where a side wall reaches past the foot's shadow in a thin sliver, the outline goes round it
    \[S\]: the phone's shape was opened and closed by a disc of 13 pixels. The foot's underside lies in the phone's
    shadow, as dark as the ground; the cut follows the front's lower edge there.
-2. It was reduced to 957 × 2048 by the recipe.
-3. The screen was replaced by the live one: the display's window was cut out, and a shade laid over the glass at its top,
-   where the cover throws one in the photograph.
+2. The display's glass round its cells was painted as the frame round it. The cells sit at the foot of the window in the
+   cover and take its width; above them the photograph shows a band of the glass, in the cover's shade, and the live
+   screen takes only the cells. The window and the 10 pixels round it, where its edge fades into the frame, were filled
+   smoothly from the frame all round it, and given the frame's grain.
+3. It was reduced to 957 × 2048 by the recipe.
+4. The screen was replaced by the live one: the cells' rectangle was cut out.
 
 ## Screen, frame and scale
 
@@ -75,7 +78,7 @@ for byte.
 
 | | Manifest | Measured |
 |---|---|---|
-| Screen | `[190, 476, 575, 411]` | the window in the cover is 1008 × 770 pixels of the photo (the half-way crossings of the bezel's dark and the glass's grey) \[C\]; below a darker band at its top, where the cover throws a shade, the glass's lit part is 1008 × 700: 96 × 68 cells at 10.5 pixels each, the cover hiding the outer cells \[D\]. The 98 × 70 cells take the window's width, in their proportions, at its foot \[D\]; the window is the hole |
+| Screen | `[190, 476, 575, 411]` | the window in the cover is 1008 × 770 pixels of the photo (the half-way crossings of the bezel's dark and the glass's grey) \[C\]; below a darker band at its top, where the cover throws a shade, the glass's lit part is 1008 × 700: 96 × 68 cells at 10.5 pixels each, the cover hiding the outer cells \[D\]. The 98 × 70 cells take the window's width, in their proportions, at its foot \[D\]. The rest of the window is painted as the frame, and only the cells are cut, as on the other colour phones |
 | Frame | `[0, 0, 957, 2048]` | the outline and 16 pixels round it \[S\] |
 | Scale | `19.36` | the phone's 2,013 pixels over its published 104 mm \[D\] |
 
@@ -94,8 +97,12 @@ four directions of the Navi key and the twelve keypad keys.
 - `silver`, below the threshold \[C\]: the outer pieces of the keypad, of 1 and 4, 3 and 6, 7 and `*`, and 9 and `#`. Each
   outline lies on its cap's edge, checked at 3×; where an outer piece meets the middle one, the groove between them
   holds both pieces' edges, and the keys' edges are soft in the picture.
-- `silver-worn` \[C\]: the same pieces fitted the same way, on the photograph's caps. The right pieces of the keypad (3 and
-  6, 9 and `#`) are set by hand \[S\]: fitted as the left ones' mirror images, they reached over the gap into the middle
-  pieces, as the photo's keypad isn't quite symmetric; they are the fitted shapes with their left side moved to the gap's
-  middle. Below the threshold \[C\]: the two rockers and the piece of 2 and 5, each on its cap's edge, checked at 3×.
+- `silver-worn`, fitted and then made symmetric by hand \[S\]: the same pieces, fitted the same way on the photograph's
+  caps \[C\]. The photograph shows the phone turned by 0.7° and its keypad not quite symmetric, so the right pieces as
+  fitted were up to 9 pixels from the left ones' mirror images. The left pieces and the left halves of the middle ones
+  are kept as fitted; the right pieces are their mirror images about the keypad's axis, each middle piece its left half
+  and that half's mirror image, and the cuts between keys lie square to the axis. The piece of 2 and 5 was lowered at
+  its top onto the edge of the keypad's opening, where the other pieces end (the fit had put it on the frame above),
+  and it and the piece of 8 and 0 are narrowed about the axis by 0.985, to keep clear of the outer pieces. All are
+  pinned. On the right the outlines lie a few pixels off their caps' edges at most, checked at 3×.
 - Plugs (the charger, the headset, its button and the SIM card) are inputs that no picture places.
