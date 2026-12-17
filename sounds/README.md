@@ -15,15 +15,19 @@ ngfxe's apps and command line read them here, or from a copy beside the program 
 
 ## The record and the checks
 
-- **`sounds.json`** records each piece and file: title, author, page, licence (SPDX) and the credit asked for; the
-  source as fetched (address, date, size, SHA-256; kept outside the repository); the recipe and changes; each file's
-  size, SHA-256 and the decodings the emulator takes. Its bytes are the set's identity, which a replay log names by
-  SHA-256, so it changes only through the sounds' tool, as a new set.
-- **`CREDITS.md`** is generated from it by `cargo xtask sounds credits`; never edit it by hand.
-- **`cargo xtask sounds check`** holds every file to the record and the credits to their regeneration; ngfxe's guard
-  refuses a file the record does not name.
-- **`cargo xtask sounds build --sources DIR`** makes every file again with the sounds' tool and ffmpeg, from its source
-  in DIR, found by SHA-256. The tool draws the test patterns, which have no source.
+- `sounds.yaml` records each piece and file: title, author, page, licence (SPDX) and the credit asked for; the source
+  as fetched (address, date, size, SHA-256; kept outside the repository); the recipe and changes; each file's size,
+  SHA-256 and the decodings the emulator takes. Its records are the set's identity, which a replay log names: the
+  SHA-256 of the records written as JSON, the `sounds.json` this file was before it was YAML. So the records change
+  only through the sounds' tool, as a new set. It is written in ngfxe's YAML subset (ngfxe's
+  `src/shared/libs/base/ngfxe-yaml`), in one canonical form, and described by ngfxe's
+  `schemas/ngfxe.sounds-1.schema.json`.
+- `CREDITS.md` is generated from it by `cargo xtask sounds credits`, which also writes the record in its canonical form;
+  never edit the credits by hand.
+- `cargo xtask sounds check` holds every file to the record, the record to its canonical form and the credits to their
+  regeneration; ngfxe's guard refuses a file the record does not name.
+- `cargo xtask sounds build --sources DIR` makes every file again with the sounds' tool and ffmpeg, from its source in
+  DIR, found by SHA-256. The tool draws the test patterns, which have no source.
 
 No sound is compiled in. Each host decodes the file with ropus, a fixed-point libopus port that gives the same samples
 natively and in WebAssembly. The emulator names a sound by its samples' SHA-256, so a replay needs the same files.

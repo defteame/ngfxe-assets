@@ -10,7 +10,7 @@ terms are not the code's, kept apart from its code. ngfxe mounts this repository
 | Folder | What it holds | What reads it |
 |---|---|---|
 | [`skins/`](skins) | the built-in skins, a package per phone: its manifest (`skin.json`), its pictures (cutouts of Nokia's press pictures) and a README; `fit-list.json`, the outlines the skins check accepts below its fit threshold | ngfxe's apps, built in; `cargo xtask skins check` |
-| [`sounds/`](sounds) | the built-in sounds: three pieces of Kevin MacLeod's music and test patterns ngfxe generates; `sounds.json`, their record; `CREDITS.md` | ngfxe's desktop app, web app and command line; `cargo xtask sounds check` |
+| [`sounds/`](sounds) | the built-in sounds: three pieces of Kevin MacLeod's music and test patterns ngfxe generates; `sounds.yaml`, their record; `CREDITS.md` | ngfxe's desktop app, web app and command line; `cargo xtask sounds check` |
 | [`device-content/`](device-content) | software the emulated phones get from neither their firmware nor ngfxe: the Java applications Nokia's functional covers install, archived byte for byte | ngfxe's scenarios and its guard |
 | [`product-catalog/`](product-catalog) | pictures of the phones in ngfxe's product catalog (`src/product-catalog/data/`), display copies of Nokia's press photos and website pictures, a folder per phone | ngfxe's catalog browser; `cargo xtask catalog check` |
 
