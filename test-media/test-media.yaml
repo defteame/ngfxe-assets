@@ -1,0 +1,36 @@
+about: >-
+  The test media's record, read by ngfxe's guard and its `cargo xtask assets attribution`: each file the project made,
+  its size and SHA-256, its licence (the project's own: MPL-2.0), and the line of README.md whose command makes it
+  again.
+
+files:
+  - file: "rt-2048x1536.jpg"
+    bytes: 205101
+    sha256: "e05086013e3cbf520842aa8c568bbee950720f6e47b8e34f839448b2d266608d"
+    licence: "MPL-2.0"
+    recipe: "README.md:28"
+  - file: "rt-3264x2448.jpg"
+    bytes: 444646
+    sha256: "32656718b66535ff19a099916904ba8d02d78c4f650980a8206679e8862fd653"
+    licence: "MPL-2.0"
+    recipe: "README.md:28"
+  - file: "rt-tone.mp3"
+    bytes: 128731
+    sha256: "8c3035135f6d8d7b06e521354457407e199da67239a952b0a79379ebf9e7cc87"
+    licence: "MPL-2.0"
+    recipe: "README.md:33"
+  - file: "rt-tone.aac"
+    bytes: 98761
+    sha256: "3b3042859c6587a776e7b127fc806148c84b58b572561c25ebf3995dd3abfb27"
+    licence: "MPL-2.0"
+    recipe: "README.md:34"
+  - file: "rt-h263-qcif30.3gp"
+    bytes: 815104
+    sha256: "cb7f5edb53f5ee809f483e413e07cb794534dc84ea88f9ebe339dafa474ae859"
+    licence: "MPL-2.0"
+    recipe: "README.md:39"
+  - file: "rt-mp4v-qcif30.3gp"
+    bytes: 815058
+    sha256: "826b7358efa7a13aed579c47db103a8a25f558ce9907ccfa43e3dc43eb723df0"
+    licence: "MPL-2.0"
+    recipe: "README.md:39"

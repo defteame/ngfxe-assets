@@ -9,6 +9,9 @@
 *.jpg  binary
 *.opus   binary
 *.frames binary
+# the earlier sound sets' records the set extends: kept byte for byte, each named by its SHA-256 (the identity a replay
+# log names)
+sounds/history/*.json -text
 # the device content's archived files, each kind's original/ and memory/: byte for byte
 device-content/**/original/** -text -diff binary
 device-content/**/memory/** -text -diff binary
