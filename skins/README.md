@@ -11,7 +11,8 @@ CC BY 4.0 ([`nhm-7`](nhm-7/README.md); [`NOTICE.md`](../NOTICE.md)).
 Each of Nokia's pictures is cut out of its original: the Internet Archive's capture byte for byte, or the file inside a
 captured ZIP. The originals are kept unaltered, outside the public repositories; the manifest records each by its
 SHA-256 and pixel size. The 6020's two originals and the 8310's two are worked copies of their photos on a plain green
-ground: their READMEs name every step, and the photos as they were fetched are kept beside them.
+ground: their READMEs name every step, and the photos as they were fetched are kept beside them. The 2300's is a
+worked copy of the cover picture inside a captured user guide (a PDF); its README names every step too.
 
 `ngfxe skin cutout` makes each picture by its manifest's recipe (`cutout`): by default the white ground made transparent
 (tolerance 8), a 3-pixel edge freed of it and, on a front, the display's glass cut through. A README names any other
@@ -30,8 +31,8 @@ keypads of the 6020 and the 8310 have one for each look.
 
 - **Screen:** the phone's view in phone pixels: on the colour phones the whole 130 × 130 glass, the firmware's
   128 × 128 picture with a one-pixel border round it. Its rectangle is the glass's edges, the half-way crossings of the
-  averaged edge profiles unless a README says otherwise, rounded outward to cover the whole display. On the 8310 it is
-  the 84 × 48 cells alone; the glass around them shows through a window cut a little wider (`holes`).
+  averaged edge profiles unless a README says otherwise, rounded outward to cover the whole display. On the 8310 and the
+  2300 it is the cells alone; the glass around them shows through a window cut a little wider (`holes`).
 - **Frame:** the phone's outline and 16 pixels around it \[S\], less where the picture ends.
 - **Scale:** pixels per millimetre, the phone's length on the picture over its published length \[D\], so the views of a
   look stand at one size.
