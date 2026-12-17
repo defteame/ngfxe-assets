@@ -2,7 +2,7 @@
   "schema": "ngfxe.skin/5",
   "id": "rm-37",
   "title": "Nokia 6610i",
-  "version": 11,
+  "version": 12,
   "author": "ngfxe",
   "description": "The Nokia 6610i in dark blue, from the front, the back and the right side. Its pictures are Nokia's 2004 press photos, cut out of their white ground.",
   "fits": ["RM-37"],
@@ -37,7 +37,7 @@
           "screens": [
             {
               "display": "main",
-              "rect": [198, 347, 340, 343]
+              "rect": [198, 347, 341, 345]
             }
           ],
           "keys": [

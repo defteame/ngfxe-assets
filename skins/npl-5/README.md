@@ -17,6 +17,7 @@ Nokia's other two pictures of the 5140 are angled and are not used.
 
 The blue front's recipe takes colours within 28 of white as ground (`tolerance`): under the phone's foot, beside the
 connector, the photo's ground turns a light grey, up to 27 from white, which the usual 8 leaves as bright specks.
+The red front's recipe cuts one such speck away beside the foot's left corner (`holes`).
 
 ## Screens, frames and scales
 
@@ -27,8 +28,8 @@ phone keeps its place and its size.
 
 | View | Screen (x, y, width, height) | Measured | Frame | Scale (pixels per mm) |
 |---|---|---|---|---|
-| blue front | `[225, 473, 502, 493]` | 503.6 × 491.7 pixels, about 3.8 photo pixels a phone pixel; the width trimmed by a pixel and a half each side to the screen's square within 2 % \[S\] | `[43, 42, 858, 1925]` | `17.77` (1,893 pixels) |
-| red front | `[182, 285, 331, 330]` | 330.1 × 329.4 pixels, about 2.5 photo pixels a phone pixel | `[57, 0, 583, 1283]`, 7 pixels above the phone (the picture's top) | `11.83` (1,260 pixels) |
+| blue front | `[223, 473, 503, 494]` | 503.6 × 491.7 pixels, about 3.8 photo pixels a phone pixel, square within 2 %; set by eye so that nothing of the photo's screen shows beside it \[S\] | `[43, 42, 858, 1925]` | `17.77` (1,893 pixels) |
+| red front | `[182, 285, 331, 331]` | 330.1 × 329.4 pixels, about 2.5 photo pixels a phone pixel; one more row below, where the photo's screen still shows | `[57, 0, 583, 1283]`, 7 pixels above the phone (the picture's top) | `11.83` (1,260 pixels) |
 
 ## Keys
 

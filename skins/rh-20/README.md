@@ -20,6 +20,12 @@ must not be altered in any way." The pink pictures' credit, terms and sources ar
 The bank's high-resolution ZIPs were never captured, so these are the largest copies that survive. The pink originals'
 EXIF holds the studio's metadata; the cutouts carry none.
 
+The pink front is cut along an outline, 1.6 pixels inside the photo's edge (`holes`) \[C\]: taken by its colour alone, the
+ground left a dotted light line along the phone's dark rim.
+
+The dark grey front is cut along an outline too, 1.6 pixels inside the photo's edge (`holes`) \[C\], for the same light
+line on its rim.
+
 ## Screens, frames and scales
 
 Each scale is over the phone's published 107 mm \[D\].
@@ -27,7 +33,7 @@ Each scale is over the phone's published 107 mm \[D\].
 | View | Screen (x, y, width, height) | Edges (left, right, top, bottom) \[C\] | Photo pixels a phone pixel | Frame | Scale (pixels per mm) |
 |---|---|---|---|---|---|
 | grey front | `[183, 216, 245, 247]` | 183.25, 427.39, 216.45, 462.19 | 1.88 | `[83, 22, 437, 966]` | `8.73` (934 pixels) |
-| pink front | `[206, 221, 233, 233]` | 206.17, 438.67, 221.26, 453.64 | 1.79 | `[107, 29, 421, 929]` | `8.38` (897 pixels) |
+| pink front | `[206, 221, 234, 234]` | 206.17, 438.67, 221.26, 453.64, and one more column and row, where the photo's screen still shows | 1.79 | `[107, 29, 421, 929]` | `8.38` (897 pixels) |
 | pink back | — | — | — | `[5, 0, 436, 968]`, 4 pixels above the phone (the picture's top) | `8.86` (948 pixels) |
 
 ## Keys
