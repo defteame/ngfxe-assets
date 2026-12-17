@@ -10,8 +10,8 @@ CC BY 4.0 ([`nhm-7`](nhm-7/README.md); [`NOTICE.md`](../NOTICE.md)).
 
 Each of Nokia's pictures is cut out of its original: the Internet Archive's capture byte for byte, or the file inside a
 captured ZIP. The originals are kept unaltered, outside the public repositories; the manifest records each by its
-SHA-256 and pixel size. The 8310's two originals are worked copies of their photos on a plain green ground: its README
-names every step, and the photos as they were fetched are kept beside them.
+SHA-256 and pixel size. The 6020's two originals and the 8310's two are worked copies of their photos on a plain green
+ground: their READMEs name every step, and the photos as they were fetched are kept beside them.
 
 `ngfxe skin cutout` makes each picture by its manifest's recipe (`cutout`): by default the white ground made transparent
 (tolerance 8), a 3-pixel edge freed of it and, on a front, the display's glass cut through. A README names any other
@@ -21,7 +21,7 @@ originals at hand, `cargo xtask skins check --originals DIR` makes each picture 
 
 A light can have a picture of its own (`lit`, named `<look>-<view>-<light>-lit.webp`): the view's picture with that
 light on, the same size, transparent wherever the light changes nothing. The apps fade it in as the light comes on. The
-8310's keypad has one.
+keypads of the 6020 and the 8310 have one for each look.
 
 ## Measurements
 
