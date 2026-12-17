@@ -3,8 +3,9 @@
 The built-in skin packages, one folder per phone, named by its type designator in lower case. Each holds a manifest,
 `skin.json` ([`ngfxe.skin/5`](https://github.com/defteame/ngfxe/blob/main/docs/formats/skin.md)), its pictures and a
 README. The manifests and the READMEs are the project's own (MPL-2.0). The pictures are Nokia's, under the terms each
-README quotes, except those of the 8310's second look: they are made from a photo of the National Museum of Norway under
-CC BY 4.0 ([`nhm-7`](nhm-7/README.md); [`NOTICE.md`](../NOTICE.md)).
+README quotes, except those of two second looks: the 8310's is made from a photo of the National Museum of Norway under
+CC BY 4.0 ([`nhm-7`](nhm-7/README.md)), the 1600's from DYVER's photo under CC BY-SA 4.0, a licence its picture keeps
+([`rh-64`](rh-64/README.md); [`NOTICE.md`](../NOTICE.md)).
 
 ## Pictures
 
