@@ -50,18 +50,14 @@ for byte.
 The picture places all 19 keys of the 2300 \[C\]: the Navi key under the display (`select`), C (`clear`), the four
 directions of the pad below it, the twelve keypad keys and the power key.
 
-- Fitted \[C\]: C, a round key; the pad as one cap, its four directions cut along its diagonals; the keypad as six
-  pieces, each two keys high (1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9 and `#`), each fitted as a cap and cut
-  along its ridge.
-- The Navi key is drawn by hand over the whole lens, from the tips of its rim to its foot below the light, and pinned
-  \[S\]: the fit finds only the dish inside it.
-- Made symmetric about the keypad's middle line \[S\], as the phone is: each right outline as the fit left it, the
-  left one its mirror image, and each outline of the middle column (the pad and the middle pieces) the mean of it
-  and its mirror image, the pad's from its right half. The picture is not quite symmetric: the outer pieces
-  meet the middle ones differently on its two sides. So a left key's inner corner lies up to about 2 mm from where the
-  picture shows it.
-- The power key is the clear key's outline mirrored about the same line \[S\]: a key of that name keeps the place it is given.
-- Below the threshold \[C\]: the pieces of 1 and 4, 2 and 5, 3 and 6, and 8 and 0. Each outline lies on its cap's edge
-  or its partner's mirror image, checked at 3×. Where an outer piece meets the middle one, the edge the fit finds is the
-  middle piece's rim, and the printed keys' edges are soft.
+- Set on the picture and pinned \[C\]: each outline lies on the edge of its cap as a finger would press it, checked at
+  4×. C and the power key are round, each on the edge of its face inside its ring. The Navi key covers the whole lens,
+  tip to tip along its outer rim. The pad is one cap, its four directions cut from it along its diagonals. The keypad
+  is six pieces, each two keys high (1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9 and `#`), each on its own edge,
+  its two keys cut from it along its ridge.
+- Where an outer piece meets a middle one \[C\]: the outer piece runs under the middle one, so its outline follows the
+  middle piece's rim out to the tips that show beside it. Where the two meet on a dark line, they part along its middle.
+- Each piece on its own edge \[C\]: the picture is not quite symmetric, as the outer pieces meet the middle ones
+  differently on its two sides. A right outline lies about 1 px on average from its left partner's mirror image, up to
+  5 px at the tips; the power key 1.4 px at most from the C key's.
 - Plugs (the charger, the headset, its button and the SIM card) are inputs that no picture places.
