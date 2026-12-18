@@ -7,8 +7,8 @@ the smallest that still gives its scene its heaviest load. They are the project'
 ffmpeg 8.1.1 (its `-fflags +bitexact -flags +bitexact` output, which the commands below make again byte for byte), and
 under the Mozilla Public License 2.0 as the project's other files here. The small ones are in ngfxe's `tests/media`.
 
-Each file is a row of [`test-media.tsv`](test-media.tsv): its size and SHA-256, its licence, and the line below
-whose command makes it again. ngfxe's guard passes a file here only as its row records it.
+Each file is an entry of [`test-media.yaml`](test-media.yaml): its size and SHA-256, its licence, and the line below
+whose command makes it again. ngfxe's guard passes a file here only as its entry records it.
 
 | File | What it is |
 |---|---|

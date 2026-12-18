@@ -16,21 +16,25 @@ ngfxe's apps and command line read them here, or from a copy beside the program 
 
 ## The record and the checks
 
-- **`sounds.json`** records each piece and file: title, author, page, licence (SPDX) and the credit asked for; the
-  source as fetched (address, date, size, SHA-256; kept outside the repository); the recipe and changes; each file's
-  size, SHA-256 and the decodings the emulator takes. Its bytes are the set's identity, which a replay log names by
-  SHA-256, so it changes only through the sounds' tool, as a new set.
-- **`CREDITS.md`** is generated from it by `cargo xtask sounds credits`; never edit it by hand.
-- **`cargo xtask sounds check`** holds every file to the record and the credits to their regeneration; ngfxe's guard
-  refuses a file the record does not name.
-- **`cargo xtask sounds build --sources DIR`** makes every file again with the sounds' tool and ffmpeg, from its source
-  in DIR, found by SHA-256. The tool draws the test patterns, which have no source.
-- **The speech frames** are made by that tool from each file's own 8 kHz decoding, through ffmpeg's encoders outside
-  the repository: libgsm for the full rate, OpenCORE AMR-NB for AMR, in each mode the manifest lists (the four test
+- `sounds.yaml` records each piece and file: title, author, page, licence (SPDX) and the credit asked for; the source
+  as fetched (address, date, size, SHA-256; kept outside the repository); the recipe and changes; each file's size,
+  SHA-256 and the decodings the emulator takes. Its records are the set's identity, which a replay log names: the
+  SHA-256 of the records written as JSON, the `sounds.json` this file was before it was YAML. So the records change
+  only through the sounds' tool, as a new set. It is written in ngfxe's YAML subset (ngfxe's
+  `src/shared/libs/base/ngfxe-yaml`), in one canonical form, and described by ngfxe's
+  `schemas/ngfxe.sounds-1.schema.json`.
+- `CREDITS.md` is generated from it by `cargo xtask sounds credits`, which also writes the record in its canonical form;
+  never edit the credits by hand.
+- `cargo xtask sounds check` holds every file to the record, the record to its canonical form and the credits to their
+  regeneration; ngfxe's guard refuses a file the record does not name.
+- `cargo xtask sounds build --sources DIR` makes every file again with the sounds' tool and ffmpeg, from its source in
+  DIR, found by SHA-256. The tool draws the test patterns, which have no source.
+- The speech frames are made by that tool from each file's own 8 kHz decoding, through ffmpeg's encoders outside the
+  repository: libgsm for the full rate, OpenCORE AMR-NB for AMR, in each mode the record lists (the four test
   patterns' 10.2, 7.95 and 4.75 kbit/s frames with ffmpeg 8.1.1). Only the frames are kept here; each frames entry of
-  `sounds.json` names the encoder that made it.
-- **`history/`** keeps the manifest of each earlier set this one extends, byte for byte, named by its SHA-256
-  (`extends` in `sounds.json`). A set that only adds files extends the one before it, so a replay log that names the
+  `sounds.yaml` names the encoder that made it.
+- `history/` keeps each earlier set this one extends as its identity's JSON, byte for byte, named by its SHA-256
+  (`extends` in `sounds.yaml`). A set that only adds files extends the one before it, so a replay log that names the
   earlier set still replays; `cargo xtask sounds check` holds every file of an earlier set here unchanged, and the
   sounds' tool refuses to write a set that changed or dropped one (`--extends EARLIER` records the earlier set).
 

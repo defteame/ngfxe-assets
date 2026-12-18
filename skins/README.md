@@ -40,7 +40,7 @@ keypads of the 6020 and the 8310 have one for each look.
 - **Keys:** `cargo xtask skins fit` finds each cap's edge along its outline's normals and fits the outline onto it
   \[C\]. A cap (`caps`) is fitted whole and cut into its keys. A `pinned` outline is set by hand: the fit never moves
   it, and the check does not hold it to the threshold. An outline below the threshold passes only if
-  [`fit-list.json`](fit-list.json) lists it; the package's Keys section says why (each checked at 3×).
+  [`fit-list.yaml`](fit-list.yaml) lists it; the package's Keys section says why (each checked at 3×).
 - **Side and top keys**, which a front shows only edge on, are placed on the rim. A target widened over the ground is
   there for a pointer to hit.
 - **Plugs** (the charger, a headset and its button, the SIM holder) are inputs that no picture places.

@@ -10,13 +10,13 @@ body:
       value: |
         Use this form if you hold the rights to a file of this repository, or act for whoever does, and want it removed.
         The file is removed from the default branch at once, and no release from the next one on ships it; you are
-        answered here. Each file's rights holder, source and terms as the project recorded them are its row of
-        `ATTRIBUTION.tsv`.
+        answered here. Each file's rights holder, source and terms as the project recorded them are its entry of
+        `ATTRIBUTION.yaml`.
   - type: input
     id: file
     attributes:
       label: The file
-      description: Its path in this repository, or its row of ATTRIBUTION.tsv.
+      description: Its path in this repository, or its entry of ATTRIBUTION.yaml.
       placeholder: skins/<package>/<file>.webp
     validations:
       required: true
