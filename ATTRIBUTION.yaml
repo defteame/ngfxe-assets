@@ -7126,16 +7126,14 @@ files:
     terms: "none recorded"
     made_by_ngfxe: "resized to a WebP display copy of 800 × 281, from 822 × 289; nothing else"
   - path: "product-catalog/dct4/8310-nhm7/lead.webp"
-    sha256: "10bf4066a0b1e89603483aee1555f3c305403f9fce7c014355a894ed2c18f24d"
-    bytes: 28978
+    sha256: "4e1db07640797ae34f08ade68123f482fcb2ce564f9746c1a76e8cd2b1d3778f"
+    bytes: 28770
     kind: "catalog picture: Nokia press photo"
     rights_holder: "Nokia"
     credit: "Nokia"
-    source_url: >-
-      https://web.archive.org/web/20010610111415/http://www.nokia.com:80/press/photo/phones/jpeg/13_8310_lowres.jpg
-    archive_url: >-
-      https://web.archive.org/web/20010610111415id_/http://www.nokia.com:80/press/photo/phones/jpeg/13_8310_lowres.jpg
-    date_read: "2026-10-09"
+    source_url: "https://web.archive.org/web/20010607163503/http://www.nokia.hu:80/photo/13_8310.jpg"
+    archive_url: "https://web.archive.org/web/20010607163503id_/http://www.nokia.hu:80/photo/13_8310.jpg"
+    date_read: "2026-12-15"
     terms: "none recorded"
     made_by_ngfxe: "a WebP display copy at its original's size, nothing else"
   - path: "product-catalog/dct4/8390-nsb8/front-black.webp"
@@ -7869,8 +7867,8 @@ files:
     terms: "none recorded"
     made_by_ngfxe: "a WebP display copy at its original's size, nothing else"
   - path: "skins/nhl-4jx/green-front.webp"
-    sha256: "e3a15cc2553af48cd67b43f96ea62fdf9a55cfc0fe0a7586a80d101eb341b8d8"
-    bytes: 413356
+    sha256: "a6ed614c3c3b515288aab226abd633a9e0a8cc879c613186dac051a335c515cd"
+    bytes: 410792
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2003"
@@ -7942,8 +7940,8 @@ files:
       straightened, made 2.8 % taller, cut out, the screen's window opened and shaded at its edges; cut out of its
       background into a lossless WebP with alpha, the frame's shade laid on the screen's glass
   - path: "skins/npl-5/blue-front.webp"
-    sha256: "ba80003608cf822e99e52fd4de588456faed9e0ff7d0349cd19fffdcadd92838"
-    bytes: 1092706
+    sha256: "dc0ef628405c51365fedc7caf37dd8b5153275d6ff464bc4d51b29e9d4895c20"
+    bytes: 1091760
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2004"
@@ -7955,8 +7953,8 @@ files:
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/npl-5/red-front.webp"
-    sha256: "19ae89a0729c58cfb6fbb2d60b0b6aa004b1b1799c31893420de02e618aa531b"
-    bytes: 659338
+    sha256: "4aa07eabef8b47d84000b201b17521cc807a15e428112e700d20b7ceedbd6fef"
+    bytes: 658350
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2004"
@@ -7995,8 +7993,8 @@ files:
       copyright line
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 970x2048 pixels"
   - path: "skins/rh-20/grey-front.webp"
-    sha256: "df2eadff6992e83dc12fe9f25ccdb221818d1b182beae0e8a89db76915916a11"
-    bytes: 294980
+    sha256: "9bdea2df2f219e91f22fddc9ddc7f0f4f2e33aa0673679d7e15cb63df804e482"
+    bytes: 286282
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2003"
@@ -8022,8 +8020,8 @@ files:
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-20/pink-front.webp"
-    sha256: "c143cfffe142cb9a85389cf96e60c09e5b0f127617148574c1a7ea3d83058d40"
-    bytes: 227236
+    sha256: "18fab620313f91bfd25dd938a17106fa84ae1a987482f3cc15c542f84ef0d0d3"
+    bytes: 219148
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2003"
@@ -8035,8 +8033,8 @@ files:
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-37/blue-front.webp"
-    sha256: "5c9d4ebea706eae737bc2a676d11ee7e4af03cad94c98875a67dba928599b78d"
-    bytes: 603180
+    sha256: "d9e6600dedb83341be769af8b5e9db69cb07e3367287304a25c805c53809c524"
+    bytes: 595552
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2004"
@@ -8061,8 +8059,8 @@ files:
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-37/fun-shell-red-front.webp"
-    sha256: "576782243e8565b2eaccdaef20e70f0022f3b009168af0ef6adbafb0b79c9b79"
-    bytes: 629086
+    sha256: "5d24d595872f8a4b6c14d3fc4c4c282c20a0ba3f14d7f8e8304189abf150615b"
+    bytes: 626988
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2004"
@@ -8086,17 +8084,19 @@ files:
     terms: "Not known: the NFC trial's press kit of 2005 was archived without the page that would have given its terms"
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 2048x1543 pixels"
   - path: "skins/rh-37/nfc-shell-front.webp"
-    sha256: "e1c8b959d9040922d9b625567e16f62fe812175d5e4d2967c51fc4425eadda9d"
-    bytes: 389192
+    sha256: "cb6419e628292645d46fadbba3b3a58623da665d2c2e24f5e0e691bb4f0e998b"
+    bytes: 372172
     kind: "skin picture"
     rights_holder: "Nokia"
-    credit: "Nokia press image, 2005"
+    credit: "Nokia press image, 2005. Changed: reduced, cut out, the screen's window opened and made black at its edges"
     source_url: "http://www.nokia-americaspress.com/nfc/Nokia3220wShell.zip"
     archive_url: >-
       http://web.archive.org/web/20061224062204id_/http://www.nokia-americaspress.com:80/nfc/Nokia3220wShell.zip
     date_read: null
     terms: "Not known: the NFC trial's press kit of 2005 was archived without the page that would have given its terms"
-    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 2048x1543 pixels"
+    made_by_ngfxe: >-
+      cut out of its background into a lossless WebP with alpha, reduced to 2048x1543 pixels, the frame's shade laid on
+      the screen's glass
   - path: "skins/rh-37/nfc-shell-left.webp"
     sha256: "01efed668f80e44dbac66cf545072eb7470ccf498a7938cb8b30e5a540259b50"
     bytes: 198800
@@ -8110,8 +8110,8 @@ files:
     terms: "Not known: the NFC trial's press kit of 2005 was archived without the page that would have given its terms"
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 1536x2048 pixels"
   - path: "skins/rh-37/red-front.webp"
-    sha256: "6796e92085c6457d7e5f8d91c8309d895da77442e714f74bc6a4ac055610974e"
-    bytes: 477894
+    sha256: "7f31d54322eda8deae007f15c029efd7c76bb8956f00e10666b2a4bfced0e2a6"
+    bytes: 470414
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2004"
@@ -8121,6 +8121,95 @@ files:
     terms: >-
       Press Use Only. Copyright © Nokia, 2004. These pictures are intended for press use only. The pictures must not be
       altered in any way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
+  - path: "skins/rh-64/silver-front.webp"
+    sha256: "754f525b9ec44224659ae5b26eedec315ede5d7f3a6c853de1411203ffcf8633"
+    bytes: 883236
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: >-
+      Nokia user guide image, 2005. Changed: the colours turned from CMYK to sRGB and matched to Nokia's press picture,
+      the marks for Chinese input painted out and the keys 1, 2, 3 and # lettered as on the European keypad, enlarged to
+      twice its size, cut out, the display's field round its cells painted as the frame, the screen's window opened
+    source_url: "http://nds2.nokia.com/files/support/china/phones/guides/9239688_1600_UG_HK_en.pdf"
+    archive_url: "http://web.archive.org/web/20060524132259id_/http://nds2.nokia.com:80/files/support/china/phones/guides/9239688_1600_UG_HK_en.pdf"
+    date_read: null
+    terms: >-
+      Copyright © 2005 Nokia. All rights reserved. Reproduction, transfer, distribution or storage of part or all of the
+      contents in this document in any form without the prior written permission of Nokia is prohibited.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
+  - path: "skins/rh-64/silver-worn-front.webp"
+    sha256: "3cb3646576d66d4e104c4dbf7269aedca4e46c20fd48288e568afaefb9bc7c9a"
+    bytes: 1034862
+    kind: "skin picture"
+    rights_holder: >-
+      Photo: DYVER, CC BY-SA 4.0, via Wikimedia Commons. Changed: cut out, the display's glass round its cells painted
+      as the frame, reduced, the screen's window opened
+    credit: >-
+      Photo: DYVER, CC BY-SA 4.0, via Wikimedia Commons. Changed: cut out, the display's glass round its cells painted
+      as the frame, reduced, the screen's window opened
+    source_url: "https://commons.wikimedia.org/wiki/File:Nokia_1600,_Silber_-_2.jpg"
+    archive_url: null
+    date_read: null
+    terms: "Creative Commons Attribution-ShareAlike 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 957x2048 pixels"
+  - path: "skins/rm-30/graphite-front-keypad-lit.webp"
+    sha256: "6a1624df1ff0ed6ca831b243297d9dd1f33a1df9cf2540fb78cf977a2f28fe3c"
+    bytes: 268836
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: "Nokia press image, 2004. Changed: reduced, cut out, the keypad's light added (ngfxe's own)"
+    source_url: "http://www.nokia.ch/pool/pics/about_nokia/press/photo/phones/zip/6020_03.zip"
+    archive_url: "http://web.archive.org/web/20051104072119id_/http://www.nokia.ch:80/pool/pics/about_nokia/press/photo/phones/zip/6020_03.zip"
+    date_read: null
+    terms: >-
+      Not known: Nokia Switzerland's press photo archive offered the pictures for download and for print under its
+      copyright line, with no terms of their own
+    made_by_ngfxe: >-
+      the view's picture with its light `keypad` on: a lossless WebP with alpha, transparent where the light changes
+      nothing
+  - path: "skins/rm-30/graphite-front.webp"
+    sha256: "22a57db34324629a0506964d26b6811f6d4e7083068ff6cbef1f5d4e410344f1"
+    bytes: 1608012
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: >-
+      Nokia press image, 2004. Changed: reduced, cut out, small specks and a highlight on the right shoulder retouched
+    source_url: "http://www.nokia.ch/pool/pics/about_nokia/press/photo/phones/zip/6020_03.zip"
+    archive_url: "http://web.archive.org/web/20051104072119id_/http://www.nokia.ch:80/pool/pics/about_nokia/press/photo/phones/zip/6020_03.zip"
+    date_read: null
+    terms: >-
+      Not known: Nokia Switzerland's press photo archive offered the pictures for download and for print under its
+      copyright line, with no terms of their own
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
+  - path: "skins/rm-30/silver-front-keypad-lit.webp"
+    sha256: "d8987b8e44aa55ef8ab35843025203a538ae2ef402ec722f23e4afa88a17e7da"
+    bytes: 224550
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: "Nokia press image, 2004. Changed: reduced, cut out, the keypad's light added (ngfxe's own)"
+    source_url: "http://www.nokia.ch/pool/pics/about_nokia/press/photo/phones/zip/6020_04.zip"
+    archive_url: "http://web.archive.org/web/20051104073016id_/http://www.nokia.ch:80/pool/pics/about_nokia/press/photo/phones/zip/6020_04.zip"
+    date_read: null
+    terms: >-
+      Not known: Nokia Switzerland's press photo archive offered the pictures for download and for print under its
+      copyright line, with no terms of their own
+    made_by_ngfxe: >-
+      the view's picture with its light `keypad` on: a lossless WebP with alpha, transparent where the light changes
+      nothing
+  - path: "skins/rm-30/silver-front.webp"
+    sha256: "9e9c264872d77726cb17ad82ce186f4eba1fa7d95bbf75c24c8cf22045cb0adb"
+    bytes: 1477862
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: >-
+      Nokia press image, 2004. Changed: reduced, cut out, small specks and a highlight on the right shoulder retouched
+    source_url: "http://www.nokia.ch/pool/pics/about_nokia/press/photo/phones/zip/6020_04.zip"
+    archive_url: "http://web.archive.org/web/20051104073016id_/http://www.nokia.ch:80/pool/pics/about_nokia/press/photo/phones/zip/6020_04.zip"
+    date_read: null
+    terms: >-
+      Not known: Nokia Switzerland's press photo archive offered the pictures for download and for print under its
+      copyright line, with no terms of their own
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rm-37/blue-back.webp"
     sha256: "bce5499e4b3a00f8a37a97784eda8a0bcfd5d5e2ed156b3e99a50e0b75743b06"
@@ -8137,8 +8226,8 @@ files:
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rm-37/blue-front.webp"
-    sha256: "fb9296d1a1ff647a41d0aaa0ede80d2054027b9ce08653d95f0014e4a00f6355"
-    bytes: 672554
+    sha256: "d2ea4bb78a007f544287850423129b5f97579a2401305f4ebf4c5e35f33f1b94"
+    bytes: 671376
     kind: "skin picture"
     rights_holder: "Nokia"
     credit: "Nokia press image, 2004"
@@ -8163,6 +8252,19 @@ files:
     terms: >-
       Press Use Only. Copyright © Nokia, 2004. These pictures are intended for press use only. The pictures must not be
       altered in any way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
+  - path: "skins/rm-4/white-front.webp"
+    sha256: "3132d262e6e94b007aa22d365a4d9ad7945ac8d197234c38bb5c0046f3be4eb3"
+    bytes: 1118228
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: >-
+      Nokia user guide image, 2004. Changed: the colours turned from CMYK to sRGB, the white balanced to Nokia's press
+      photo of the white phone, the six marks of the Chinese edition painted out, cut out, the screen's window opened
+    source_url: "http://www.nokia.com.cn/mobile/2300/2300_UG_PRC_updated_150104.pdf"
+    archive_url: "https://web.archive.org/web/20040531121346id_/http://www.nokia.com.cn:80/mobile/2300/2300_UG_PRC_updated_150104.pdf"
+    date_read: null
+    terms: "版权所有 © 2003-2004 诺基亚。保留所有权利。在未经诺基亚事先书面许可的情况下，严禁以任何形式复制、传递、分发和存储本文档中的任何内容。"
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "sounds/calls/monkeys-spinning-monkeys.amr122.frames"
     sha256: "c23b8f8ede456408b801931c915dfc171279014e4aac0310be514e7e4c7bc399"
