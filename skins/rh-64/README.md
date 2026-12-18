@@ -87,22 +87,14 @@ for byte.
 The picture places all 20 keys of the 1600 \[C\]: the two soft keys, Send and End (End is also the power key), the
 four directions of the Navi key and the twelve keypad keys.
 
-- `silver`, fitted \[C\]: each soft key sits above Send or End on one rocker, fitted as a cap and cut along the ridge between
-  them, the two rockers one shape mirrored. The Navi key is one cap, its four directions cut along its diagonals. The
-  keypad is six pieces, each two keys high (1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9 and `#`), each fitted as a
-  cap and cut along its ridge; the outer pieces of a row are one shape mirrored, the middle one its own mirror image.
-- `silver`, the piece of 8 and 0, set by hand \[S\]: the fit put its sides in the grooves beside it, on the outer pieces'
-  edges, so that 8 shared pixels with 7 and 9. It is the fitted shape narrowed about its middle by 0.932, its sides on its
-  own walls (x 317.5 and 499.5), and pinned.
-- `silver`, below the threshold \[C\]: the outer pieces of the keypad, of 1 and 4, 3 and 6, 7 and `*`, and 9 and `#`. Each
-  outline lies on its cap's edge, checked at 3×; where an outer piece meets the middle one, the groove between them
-  holds both pieces' edges, and the keys' edges are soft in the picture.
-- `silver-worn`, fitted and then made symmetric by hand \[S\]: the same pieces, fitted the same way on the photograph's
-  caps \[C\]. The photograph shows the phone turned by 0.7° and its keypad not quite symmetric, so the right pieces as
-  fitted were up to 9 pixels from the left ones' mirror images. The left pieces and the left halves of the middle ones
-  are kept as fitted; the right pieces are their mirror images about the keypad's axis, each middle piece its left half
-  and that half's mirror image, and the cuts between keys lie square to the axis. The piece of 2 and 5 was lowered at
-  its top onto the edge of the keypad's opening, where the other pieces end (the fit had put it on the frame above),
-  and it and the piece of 8 and 0 are narrowed about the axis by 0.985, to keep clear of the outer pieces. All are
-  pinned. On the right the outlines lie a few pixels off their caps' edges at most, checked at 3×.
+- Both looks, set on the pictures and pinned \[C\]: each soft key sits above Send or End on one rocker, cut along the
+  ridge between them. The Navi key is one cap, its four directions cut along its diagonals. The keypad is six pieces,
+  each two keys high (1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9 and `#`), each cut along its ridge. Each cap's
+  outline lies on the edge of its face, where the face meets the dark gap round it, measured across the edge every
+  pixel or so and checked at 4×. Each key is cut from its cap, so its outer edge is the cap's.
+- `silver-worn`, the foot of each cap \[C\]: below the face the photograph shows a shining wall, which mirrors the
+  signs printed on the key. The outline ends at the face, where the brightness first falls.
+- Each piece on its own edge \[C\]: the photographs are not quite symmetric (the worn phone lies turned by 0.8°), so
+  a right outline is up to 2.5 pixels (`silver`) or 3.4 pixels (`silver-worn`) from its left partner's mirror image,
+  about 1 pixel on average.
 - Plugs (the charger, the headset, its button and the SIM card) are inputs that no picture places.
