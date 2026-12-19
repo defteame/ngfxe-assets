@@ -40,17 +40,21 @@ and its press, `select`), the twelve keypad keys, the two volume keys and the po
   lip below and its lit side, falls into the gap round it, read every pixel along the outline (a pixel's middle half a
   pixel past its corner); each outline a plain shape fitted to those points. The soft keys, Send, End and the side
   columns' keys are four corners, each rounded; 2, 5, 8 and 0 the same with their top and foot arched as the keypad
-  curves. The photo is not symmetric: each left key's outer side lies about 9 pixels further out than its partner's.
-  So each key follows its own cap, and the pairs (the soft keys, Send and End, 1 and 3, 4 and 6, 7 and 9) are not
-  each other's mirror image.
-- The navigation key \[C\], pinned: one cap, symmetric about its own upright axis (x = 580.7), its sides leaning in from
+  curves.
+- Made symmetric \[D\]: the keypad has an upright axis at column 580.5, where the middles of the inner sides of the
+  pairs, of the middle column's keys and of the navigation key lie. Each pair (the soft keys, Send and End, 1 and 3, 4
+  and 6, 7 and 9) is the average of its two traces mirrored about that axis, point for point, and 2, 5, 8 and 0 are
+  symmetric about it. The photo is not symmetric: each left key's outer side lies about 8 pixels further out than its
+  partner's, so the side columns' outer sides lie up to 4 pixels off the photo, inside the cap on the left and over
+  the rim on the right. The left keys also stand about a pixel high and the right ones half a pixel low.
+- The navigation key \[C\], pinned: one cap, symmetric about the keypad's axis (x = 580.5), its sides leaning in from
   241 pixels apart at the top to 231 at the foot, its top a little arched with rounded corners and its foot the lit lip's
   lower edge. The cap shows no grooves: it tilts as one piece. `select` is a rounded square 100 pixels across where the
   cap's diagonals cross, and the four directions are the rest of the cap cut along its diagonals, each 2 pixels from its
   neighbours and from `select`. The dish and its blue mark stand 7 pixels left of the cap's axis in the photo.
 - `*` and `#` \[C\], pinned: one piece, the bottom row's corners joined under the 0 key's chrome U, where neither this
-  photo nor Nokia's angled one shows a seam; a cap traced on the picture as the keys are, each half on its own side's
-  edge, cut into the two keys at the keypad's axis (x = 580.5).
+  photo nor Nokia's angled one shows a seam; a cap traced on the picture as the keys are, made symmetric about the
+  keypad's axis as the pairs are, its outer corners smooth curves, and cut into the two keys at the axis.
 - Volume keys \[S\]: on the left side (the product catalog: *The volume keys are on the left side*; Nokia's angled
   press photo of the graphite 6230 shows the rocker there), shown on the front as the strip the rocker makes out of the
   left rim over rows 288–562. `volup` is the upper half and `voldown` the lower, each a target from the frame's edge
