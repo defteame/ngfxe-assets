@@ -95,8 +95,9 @@ four directions of the Navi key and the twelve keypad keys.
 - `silver-worn`, the foot of each cap \[C\]: below the face the photograph shows a shining wall, which mirrors the
   signs printed on the key. The outline ends at the face, where the brightness first falls.
 - Symmetric about each keypad's axis \[C\]: the phone is, and the photographs are a pixel or two off (the worn phone
-  lies turned by 0.8°). So each pair of caps and of keys is the mean of the two outlines, each the other's mirror
-  image, and each cap and key of the middle column the mean of itself and its mirror image. The keys are cut again
-  from their caps. An outline lies about 0.4 pixels on average from where the photograph alone set it, 1.5 pixels
-  (`silver`) or 1.9 pixels (`silver-worn`) at most.
+  lies turned by 0.8°). So each pair of caps and of keys is the mean of the two outlines, the right one the left one's
+  mirror image point for point, and each cap and key of the middle column is its own mirror image, point for point.
+  Each cap is one smooth curve. Each key is cut from its cap along its ridge (the Navi key's along its diagonals), so it
+  lies on the cap's edge and inside it. An outline lies about 0.35 pixels on average from where the photograph alone
+  set it, 1.5 pixels (`silver`) or 2.0 pixels (`silver-worn`) at most.
 - Plugs (the charger, the headset, its button and the SIM card) are inputs that no picture places.
