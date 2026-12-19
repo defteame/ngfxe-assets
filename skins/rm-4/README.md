@@ -53,11 +53,13 @@ directions of the pad below it, the twelve keypad keys and the power key.
 - Set on the picture and pinned \[C\]: each outline lies on the edge of its cap as a finger would press it, checked at
   4×. C and the power key are round, each on the edge of its face inside its ring. The Navi key covers the whole lens,
   tip to tip along its outer rim. The pad is one cap, its four directions cut from it along its diagonals. The keypad
-  is six pieces, each two keys high (1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9 and `#`), each on its own edge,
-  its two keys cut from it along its ridge.
+  is six pieces, each two keys high (1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9 and `#`), each on its edge, its
+  two keys cut from it along its ridge.
 - Where an outer piece meets a middle one \[C\]: the outer piece runs under the middle one, so its outline follows the
   middle piece's rim out to the tips that show beside it. Where the two meet on a dark line, they part along its middle.
-- Each piece on its own edge \[C\]: the picture is not quite symmetric, as the outer pieces meet the middle ones
-  differently on its two sides. A right outline lies about 1 px on average from its left partner's mirror image, up to
-  5 px at the tips; the power key 1.4 px at most from the C key's.
+- Symmetric about the keypad's axis \[C\] (tilted 0.22°): the phone is, and the picture is a pixel or two off, as the
+  outer pieces meet the middle ones differently on its two sides. So each pair of pieces and of keys is the mean of the
+  two outlines, each the other's mirror image, and each piece and key of the middle column, the Navi key and the pad
+  the mean of itself and its mirror image. The keys are cut again from their pieces. An outline lies 0.6 px on average
+  from where the picture alone set it, 2.8 px at most; the power key 1.3 px at most from the C key's mirror image.
 - Plugs (the charger, the headset, its button and the SIM card) are inputs that no picture places.
