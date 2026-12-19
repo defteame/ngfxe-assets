@@ -71,18 +71,18 @@ Each picture places the board's 25 keys, all but the plugs: the two soft keys, t
 press, Send and End, the twelve keypad keys, the two volume keys, the push-to-talk key and the power key. The two
 photos' keypads lie 3 to 5 pixels apart, so each look has outlines of its own.
 
-- Traced on the pictures \[C\]: the soft keys, Send and End, 1 to 9, `*` and `#`. Each side of a cap lies where the
-  brightness, from the dark of the gap inwards, has come up by two fifths of the way to the cap's, looked for at 60
-  places a side. The upright sides are straight lines, the others smooth bows, and the corners are rounded by 7 pixels.
-  ngfxe's fit lay 1 to 2 pixels off these on the whole, but up to 6 inside on the silver phone's outer keys, whose
-  darker flanks it left out, and up to 10 outside on the graphite phone's right ones, whose caps are nearly as dark as
-  the gap. So these outlines are pinned, and the fit leaves them as they are.
-- Read by eye \[S\]: the inner sides of the soft keys, Send and End, where a pale strip lies in the gap beside the
-  stick's plate.
-- By hand \[S\]: 0, whose two lower corners stand out sharply, where the fit cut across them.
-- The stick \[S\]: its square plate is one cap, set by hand, with the button in the middle as its hole, which presses
-  the stick (`select`). The plate is cut along the lines between the corners of the two into the four directions.
-- On the rims \[S\]: the volume keys on the left (rows 594–738 and 745–882), the push-to-talk key on the right (rows
+- Traced on the pictures \[C\]: the soft keys, Send and End, 0 to 9, `*` and `#`. Each side of a cap lies on its
+  outer edge: where the brightness, its darker flanks and its lit lip taken with the cap, makes its last fall into the
+  dark of the gap, at the half-way point of that fall, read every pixel along the outline (a pixel's middle half a pixel
+  past its corner). Each outline is fitted to those points: its sides smooth bows, its corners rounded as the photo
+  shows them, the curved outer corners of `*` and `#` smooth curves, and 0's two lower corners standing out where its
+  lip widens. On the graphite phone the flank left of `#` is nearly as dark as the gap, so that side lies on the light
+  edge beyond it \[S\]. ngfxe's fit reads the brightest step instead, so on the flanked sides it scores these lower.
+  These outlines are pinned, and the fit leaves them as they are.
+- The stick \[C\]: its square plate is one cap, its sides on the plate's edges, with the button in the middle as its
+  hole, which presses the stick (`select`): a square with 17-pixel corners where the button's edge falls fastest. The
+  plate is cut along the lines between the corners of the two into the four directions, 2 pixels apart.
+- On the rims \[S\]: the volume keys on the left (rows 594–738 and 745–876), the push-to-talk key on the right (rows
   582–740) and the power key on top (columns 406–518), where the photos show them edge on. The power key's width is
   taken from Nokia's angled photos. Each is widened as far over the ground as over the case for a pointer to hit, so
   that its middle, where the app draws the key's mark, lies on the key.
