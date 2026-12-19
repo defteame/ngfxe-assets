@@ -75,13 +75,19 @@ photos' keypads lie 3 to 5 pixels apart, so each look has outlines of its own.
   outer edge: where the brightness, its darker flanks and its lit lip taken with the cap, makes its last fall into the
   dark of the gap, at the half-way point of that fall, read every pixel along the outline (a pixel's middle half a pixel
   past its corner). Each outline is fitted to those points: its sides smooth bows, its corners rounded as the photo
-  shows them, the curved outer corners of `*` and `#` smooth curves, and 0's two lower corners standing out where its
-  lip widens. On the graphite phone the flank left of `#` is nearly as dark as the gap, so that side lies on the light
-  edge beyond it \[S\]. ngfxe's fit reads the brightest step instead, so on the flanked sides it scores these lower.
-  These outlines are pinned, and the fit leaves them as they are.
+  shows them, and the curved outer corners of `*` and `#` smooth curves. ngfxe's fit reads the brightest step instead,
+  so on the flanked sides it scores these lower. These outlines are pinned, and the fit leaves them as they are.
+- Made symmetric \[D\]: each keypad has an upright axis where the middles of the pairs' sides and of the keys in the
+  middle column fit best, at column 460.9 on the graphite phone and 458.4 on the silver one. Each pair (the soft keys,
+  Send and End, 1 and 3, 4 and 6, 7 and 9, `*` and `#`) is the average of its two traces mirrored about that axis, point
+  for point, and 2, 5, 8 and 0 are symmetric about it. 0's lower corners are plain rounded corners and `*`'s lower inner
+  corner has no notch. On the graphite photo the keypad is not quite symmetric: the left sides of 2, 5 and 8 and the
+  inner sides of 7, 9, `*` and `#` lie up to about 3.5 pixels from the edges it shows. On the silver one they stay
+  within about 1.5 pixels.
 - The stick \[C\]: its square plate is one cap, its sides on the plate's edges, with the button in the middle as its
   hole, which presses the stick (`select`): a square with 17-pixel corners where the button's edge falls fastest. The
-  plate is cut along the lines between the corners of the two into the four directions, 2 pixels apart.
+  plate is cut along the lines between the corners of the two into the four directions, 2 pixels apart. The plate, the
+  button and the four directions are symmetric about the keypad's axis too.
 - On the rims \[S\]: the volume keys on the left (rows 594–738 and 745–876), the push-to-talk key on the right (rows
   582–740) and the power key on top (columns 406–518), where the photos show them edge on. The power key's width is
   taken from Nokia's angled photos. Each is widened as far over the ground as over the case for a pointer to hit, so
