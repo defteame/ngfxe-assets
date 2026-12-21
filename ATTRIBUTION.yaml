@@ -7978,19 +7978,20 @@ files:
       Press Use Only. Copyright © Nokia, 2003. These pictures are intended for press use only. The pictures must not be
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 1847x2048 pixels"
-  - path: "skins/rh-18/light-grey-front.webp"
-    sha256: "26120864030a9db3650fb6d5f8a42f32c49cf671fc1e8715e87a4816815f5189"
-    bytes: 1757594
+  - path: "skins/rh-18/charcoal-light-grey-front.webp"
+    sha256: "c26b18775be1510591a9195451fa377baed1486a2e6c2f07b51ac351e6bf50b7"
+    bytes: 160158
     kind: "skin picture"
     rights_holder: "Nokia"
-    credit: >-
-      Nokia user guide image, 2003. Changed: the colours turned from CMYK to sRGB, the eleven marks of the Taiwanese
-      edition painted out, cut out, the screen's window opened
-    source_url: "http://nds2.nokia.com/files/support/china/phones/guides/Rh-38_1100_zh_TW.pdf"
-    archive_url: "https://web.archive.org/web/20041211133627id_/http://nds2.nokia.com:80/files/support/china/phones/guides/Rh-38_1100_zh_TW.pdf"
+    credit: "Nokia press image, 2003. Changed: white ground, side view and ground shadow removed, screen opened."
+    source_url: >-
+      http://web.archive.org/web/20031126064736/http://nds2.photos.nokia.com/nokia/0,8764,33325,00.html?appId=1100
+    archive_url: "http://web.archive.org/web/20040614153213id_/http://nds2.photos.nokia.com:80/press/photo/phones/jpeg/01_1100_lowres.jpg"
     date_read: null
-    terms: "Copyright © 2003 Nokia。版權所有，翻印必究。"
-    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 881x2048 pixels"
+    terms: >-
+      Press Use Only. Copyright © Nokia, 2003. These pictures are intended for press use only. The pictures must not be
+      altered in any way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-19/blue-front.webp"
     sha256: "f5dc1c91ad69e5a1a460f8a27511025d347375f20e7a0875a36cb83b16d7abda"
     bytes: 1891334
