@@ -52,8 +52,8 @@ scroll keys (`up`, `down`), the twelve keypad keys and the power key.
 
 - Fitted \[C\] as fair splines in the keypad's plane, its axis turned 0.38° from the picture's: 1 and 3, 4 and 6, 7 and
   9, `*` and `#`, each pair one shape mirrored; 2, 5, 8, 0 and `select` each its own mirror image.
-- Set by hand \[S\], pinned: the power key and C, on their caps' edges; `up` the mirror image of the power key and
-  `down` of C, in the keypad's plane.
+- Set by hand \[S\], pinned: the power key, C, `up` and `down`, boxes square to the keypad's plane on their caps'
+  edges, each its own mirror image; `up` the mirror image of the power key and `down` of C.
 - Below the threshold \[C\]: `select` and every keypad key but 2. The picture is a print render of a rubber keymat: the
   caps' edges are soft, their lower edges fade into the lit rims under them, and the score takes a rim or the shading
   across a face for the edge. Each outline lies on average under 1.6 pixels from the edge the score finds.
