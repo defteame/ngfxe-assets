@@ -42,8 +42,11 @@ Each front places 23 of the 27 inputs the board names: the 20 face keys, the vol
 and the power key on the top. The back places the volume and power keys.
 
 - **Fitted** \[C\]: the keypad's caps by their own straight sides, rounded corners and curves, each symmetric pair one
-  shape mirrored about the phone's axis where both then fit. The four-way key is a cap, one fair spline cut into its
+  shape mirrored about the keypad's axis, roundings included. The four-way key is a cap, one fair spline cut into its
   keys along its diagonals.
+- **Bottom row** \[C\]. On both fronts the star and hash keys curve up from the foot of the 0 key. Their
+  outlines follow the bottom rim in smooth cubic curves, with the inner corners tangent to both the rim and
+  the sides facing 0. Each hash key is the reflection of the star key about its keypad’s axis.
 - **Volume rocker** \[C\]: out of the left edge over rows 183–353 of the grey front and 184–343 of the pink, and on the
   back (mirrored) out of the picture's right edge over rows 155–322. `volup` is the upper half and `voldown` the lower
   \[S\], each widened over the ground and the side.

@@ -80,7 +80,8 @@ photos' keypads lie 3 to 5 pixels apart, so each look has outlines of its own.
 - Made symmetric \[D\]: each keypad has an upright axis where the middles of the pairs' sides and of the keys in the
   middle column fit best, at column 460.9 on the graphite phone and 458.4 on the silver one. Each pair (the soft keys,
   Send and End, 1 and 3, 4 and 6, 7 and 9, `*` and `#`) is the average of its two traces mirrored about that axis, point
-  for point, and 2, 5, 8 and 0 are symmetric about it. 0's lower corners are plain rounded corners and `*`'s lower inner
+  for point, and 2, 5, 8 and 0 are symmetric about it. Where rounding the points leaves less room for a curve
+  on one side, the smaller of the two radii is used on both. The lower corners of 0 are rounded and `*`'s lower inner
   corner has no notch. On the graphite photo the keypad is not quite symmetric: the left sides of 2, 5 and 8 and the
   inner sides of 7, 9, `*` and `#` lie up to about 3.5 pixels from the edges it shows. On the silver one they stay
   within about 1.5 pixels.

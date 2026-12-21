@@ -19,7 +19,7 @@ project did to it.
 | `device-content/*/*/apps/*/original/`, `device-content/*/*/memory/` | the software of Nokia's accessories as Nokia distributed it (each file's vendor is in its row); no terms recorded | nothing: archived byte for byte |
 
 **Why Nokia's pictures are here.** Nokia offered its press pictures for press use, unaltered. ngfxe is not the press;
-each skin picture of Nokia's is a cut-out, nine also reduced, the NFC Shell's front with black glass beside its display,
+each skin picture of Nokia's is a cut-out, ten also reduced, the NFC Shell's front with black glass beside its display,
 the 8310's enlarged, the 6020's and the 8310's shown with their keypads' light off and on, and each product catalog
 picture is a display copy in another format. They are published so that ngfxe shows each phone as Nokia showed it; the
 pages that offered them survive only in the Internet Archive. Each is credited to Nokia with its sources, its terms (or

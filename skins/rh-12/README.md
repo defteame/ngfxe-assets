@@ -36,22 +36,17 @@ shadow under the phone, which would show as a grey halo on a dark page.
 The picture places all 24 keys of the 6230 \[C\]: the two soft keys, Send and End, the navigation key (four directions
 and its press, `select`), the twelve keypad keys, the two volume keys and the power key.
 
-- Traced on the picture \[C\], pinned: the soft keys, Send, End and 0 to 9. Each side lies where the cap, with its lit
-  lip below and its lit side, falls into the gap round it, read every pixel along the outline (a pixel's middle half a
-  pixel past its corner); each outline a plain shape fitted to those points. The soft keys, Send, End and the side
-  columns' keys are four corners, each rounded; 2, 5, 8 and 0 the same with their top and foot arched as the keypad
-  curves.
-- Made symmetric \[D\]: the keypad has an upright axis at column 580.5, where the middles of the inner sides of the
-  pairs, of the middle column's keys and of the navigation key lie. Each pair (the soft keys, Send and End, 1 and 3, 4
-  and 6, 7 and 9) is the average of its two traces mirrored about that axis, point for point, and 2, 5, 8 and 0 are
-  symmetric about it. The photo is not symmetric: each left key's outer side lies about 8 pixels further out than its
-  partner's, so the side columns' outer sides lie up to 4 pixels off the photo, inside the cap on the left and over
-  the rim on the right. The left keys also stand about a pixel high and the right ones half a pixel low.
-- The navigation key \[C\], pinned: one cap, symmetric about the keypad's axis (x = 580.5), its sides leaning in from
-  241 pixels apart at the top to 231 at the foot, its top a little arched with rounded corners and its foot the lit lip's
-  lower edge. The cap shows no grooves: it tilts as one piece. `select` is a rounded square 100 pixels across where the
-  cap's diagonals cross, and the four directions are the rest of the cap cut along its diagonals, each 2 pixels from its
-  neighbours and from `select`. The dish and its blue mark stand 7 pixels left of the cap's axis in the photo.
+- The centre of the blue mark on the navigation key is (573.67, 1204.30) \[C\]. This is the mean of the centres
+  of the blue pixels in the dish, with blue above 160 and at least 36 above red on a scale of 255.
+- The navigation key and the 2, 5, 8 and 0 keys have a dark side to the left of the lit face \[C\]. Their outlines
+  include that side. The right edge is the outer edge of the lit face. Its reflection about x = 573.67 gives the
+  left edge, just inside the chrome strip \[D\]. The top and foot of each key follow the bow of the keypad.
+- The outer columns, including the soft keys and Send and End, use the same axis. Each pair shares one shape
+  with matching corner radii \[C\]. The two sides of the photograph differ in lighting. The inner edges of
+  the right column include the dark band next to the bright face, as those of the centre column do \[D\].
+- The navigation key is one cap, 254 pixels wide at the top and 245 near the foot. The cap has no grooves.
+  Its centre, `select`, is a rounded square 100 pixels across on the blue mark. The four directions fill the
+  rest of the cap, divided along its diagonals with two pixels between neighbouring targets \[C\].
 - `*` and `#` \[C\], pinned: one piece, the bottom row's corners joined under the 0 key's chrome U, where neither this
   photo nor Nokia's angled one shows a seam; a cap traced on the picture as the keys are, made symmetric about the
   keypad's axis as the pairs are, its outer corners smooth curves, and cut into the two keys at the axis.

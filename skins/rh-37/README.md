@@ -65,7 +65,7 @@ power key, the left side none.
 - **Fitted** \[C\]: every key sits on a cap, one fair spline as convex as the cap, cut into its keys along the crease
   between them. The caps are the rockers (a soft key with Send or End; 1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9
   and `#`) and the five-way dish, cut along its diagonals and round `select`, its flat middle, of which the pictures
-  show no edge. Mirror caps are one shape mirrored about the phone's axis where both then fit.
+  show no edge. Each pair of caps is one shape reflected across the axis of the keypad.
 - **Redrawn by hand** \[S\] on the blue front in the skin editor, pinned: 2, 5 and their rocker's cap. On the red and
   Fun Shell fronts, 5 is the blue's, mapped by the similarity that registers the blue's outline on that front's (under a
   pixel apart on average); 2 is the blue's, mapped by the affine map that best aligns the two photos' other keys and
@@ -76,11 +76,13 @@ power key, the left side none.
   above the cap and the bottom down 1 pixel to the gap below, each straight along the cap's edge, by moving the
   outlines' control polygons so that their curves stay fair.
 - **Power key** \[S\]: on the top rim's middle (the product catalog: the power key on top).
-- **Below the threshold** \[C\]: rockers whose mirror pair is one shape while the picture's two differ a little, or
-  which are a little narrower on one side than their own mirror. On the blue front, 1 and 4 with 3 and 6; on the red, 7
-  and `*` with 9 and `#`, and 8 and 0; on the Fun Shell front, 1 and 4 with 3 and 6, and 7 and `*` with 9 and `#`; on
-  the NFC Shell rendering, the two soft keys' rockers (the right one a little wider than the left's mirror), and 8
-  and 0. Each outline lies within 2 to 4 pixels of its cap's face outline.
+- **Below the threshold** \[C\]. A pair of rockers shares a single outline reflected across the keypad's axis.
+  The photo's rims differ in width between the two sides. On the blue front this affects the soft keys' rockers
+  and 1 and 4 opposite 3 and 6. On the Fun Shell it affects 1 and 4 opposite 3 and 6, and 7 and star opposite 9
+  and hash. In the NFC Shell rendering the turned phone shows the right side of the keys at a different angle.
+  The soft keys' rockers, the five-way key and the three bottom rockers share the same axis as the rest of the
+  keypad. Their outlines lie a little inside the gap on one side and outside it on the other. The red front's
+  bottom three rockers now meet the threshold with the reflected outlines.
 
 ## Lights
 

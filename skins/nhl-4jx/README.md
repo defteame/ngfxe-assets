@@ -33,7 +33,7 @@ power key on the top.
   of each other, each cut across into its two keys; the four-way key is a cap cut along its diagonals.
 - **Redrawn by hand** \[S\] in the skin editor, pinned: 1, 3, 4, 6, 7, 9, `*` and `#` (dark caps on a lit frame, whose
   lit bands the fit takes for edges), Up, Left, Right and the four-way key's cap. The cap follows its keys' outer edges
-  within half a pixel \[C\].
+  along the dark rim \[C\]. The opposing curves share their tangents at the corners of the side columns.
 - **Volume keys** \[C\]: out of the left edge over rows 200–415. `volup` is the upper half and `voldown` the lower
   \[S\], each widened about 12 pixels out over the ground and 16 in.
 - **Power key** \[D\]: on the top towards the right-hand end, as the user's guide's picture shows it (p. 22). Its target
