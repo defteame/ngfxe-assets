@@ -8136,6 +8136,19 @@ files:
       Press Use Only. Copyright © Nokia, 2004. These pictures are intended for press use only. The pictures must not be
       altered in any way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
+  - path: "skins/rh-51/black-red-front.webp"
+    sha256: "99d5e21fa778df9c89cb36ce7b108df6736346bdd41f6b7099d4821696685ccf"
+    bytes: 327360
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: "Nokia press image, 2004. Changed: white ground removed and screen opened."
+    source_url: "http://nds2.photos.nokia.com/press/photo/phones/jpeg/7610_BlackRed_Front_lores.jpg"
+    archive_url: null
+    date_read: null
+    terms: >-
+      Press Use Only. Copyright (c) Nokia, 2004. These pictures are intended for press use only. The pictures must not
+      be altered in any way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-64/silver-front.webp"
     sha256: "754f525b9ec44224659ae5b26eedec315ede5d7f3a6c853de1411203ffcf8633"
     bytes: 883236
