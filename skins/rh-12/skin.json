@@ -2,7 +2,7 @@
   "schema": "ngfxe.skin/5",
   "id": "rh-12",
   "title": "Nokia 6230",
-  "version": 8,
+  "version": 9,
   "author": "ngfxe",
   "description": "The Nokia 6230 in graphite, from the front. Its picture is Nokia's 2003 press photo, reduced and cut out of its white ground.",
   "fits": ["RH-12"],
@@ -419,7 +419,7 @@
           ],
           "caps": [
             {
-              "keys": ["up", "right", "down", "left", "select"],
+              "keys": ["up", "right", "down", "left"],
               "pinned": true,
               "outline": [
                 [446.48, 1076.39, 8.05],
@@ -429,6 +429,12 @@
                 {"at": [690.9, 1327.09], "in": [2.95, -0.15], "out": [-87.67, 4.03], "smooth": true},
                 {"at": [456.44, 1327.09], "in": [87.67, 4.03], "out": [-2.95, -0.15], "smooth": true},
                 {"at": [451.09, 1321.57], "in": [0.06, 2.96]}
+              ],
+              "hole": [
+                [523.67, 1154.3, 22],
+                [623.67, 1154.3, 22],
+                [623.67, 1254.3, 22],
+                [523.67, 1254.3, 22]
               ]
             },
             {

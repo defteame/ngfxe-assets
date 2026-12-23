@@ -46,7 +46,8 @@ and its press, `select`), the twelve keypad keys, the two volume keys and the po
   the right column include the dark band next to the bright face, as those of the centre column do \[D\].
 - The navigation key is one cap, 254 pixels wide at the top and 245 near the foot. The cap has no grooves.
   Its centre, `select`, is a rounded square 100 pixels across on the blue mark. The four directions fill the
-  rest of the cap, divided along its diagonals with two pixels between neighbouring targets \[C\].
+  rest of the cap, divided along its diagonals with two pixels between neighbouring targets \[C\]. The cap has
+  a hole with the outline of `select`, so a press on it lights an edge of its own.
 - `*` and `#` \[C\], pinned: one piece, the bottom row's corners joined under the 0 key's chrome U, where neither this
   photo nor Nokia's angled one shows a seam; a cap traced on the picture as the keys are, made symmetric about the
   keypad's axis as the pairs are, its outer corners smooth curves, and cut into the two keys at the axis.

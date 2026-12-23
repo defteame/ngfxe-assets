@@ -64,8 +64,14 @@ power key, the left side none.
 
 - **Fitted** \[C\]: every key sits on a cap, one fair spline as convex as the cap, cut into its keys along the crease
   between them. The caps are the rockers (a soft key with Send or End; 1 and 4, 2 and 5, 3 and 6, 7 and `*`, 8 and 0, 9
-  and `#`) and the five-way dish, cut along its diagonals and round `select`, its flat middle, of which the pictures
-  show no edge. Each pair of caps is one shape reflected across the axis of the keypad.
+  and `#`) and the five-way dish, cut along its diagonals and round `select`, its middle. Each pair of caps is one shape
+  reflected across the axis of the keypad.
+- **The middle button** \[S\], `select`, is a rounded square set by hand at the height of its printed dash, pinned, on
+  the axis of the keypad. The dash's middle was measured on each picture from its white pixels \[C\]:
+  `(1558.90, 934.95)` on the NFC Shell, `(435.97, 733.72)` on the blue front, `(437.92, 729.39)` on the red and
+  `(434.74, 741.30)` on the Fun Shell. The dashes are printed 1.0, 0.1, 1.7 and 0.8 pixels beside the axis. The dish
+  has a hole with the outline of `select`, so a press on it lights an edge of its own, and the four directions keep
+  one distance from it all round.
 - **Redrawn by hand** \[S\] on the blue front in the skin editor, pinned: 2, 5 and their rocker's cap. On the red and
   Fun Shell fronts, 5 is the blue's, mapped by the similarity that registers the blue's outline on that front's (under a
   pixel apart on average); 2 is the blue's, mapped by the affine map that best aligns the two photos' other keys and
@@ -82,7 +88,9 @@ power key, the left side none.
   and hash. In the NFC Shell rendering the turned phone shows the right side of the keys at a different angle.
   The soft keys' rockers, the five-way key and the three bottom rockers share the same axis as the rest of the
   keypad. Their outlines lie a little inside the gap on one side and outside it on the other. The red front's
-  bottom three rockers now meet the threshold with the reflected outlines.
+  bottom three rockers now meet the threshold with the reflected outlines. The photos show no edge round `select`,
+  and the NFC Shell rendering shows the dish's middle as a narrow flat bar, wider than the outline and a quarter
+  as tall. So the dish's hole is listed on all four fronts.
 
 ## Lights
 
