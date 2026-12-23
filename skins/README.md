@@ -13,7 +13,8 @@ Each of Nokia's pictures is cut out of its original: the Internet Archive's capt
 captured ZIP. The originals are kept unaltered, outside the public repositories; the manifest records each by its
 SHA-256 and pixel size. The 6020's two originals and the 8310's two are worked copies of their photos on a plain green
 ground: their READMEs name every step, and the photos as they were fetched are kept beside them. The 2300's is a
-worked copy of the cover picture inside a captured user guide (a PDF); its README names every step too.
+worked copy of the cover picture inside a captured user guide (a PDF); its README names every step too. The 6600's is
+PhoneDB's copy of Nokia's full-size press photo, byte for byte: only a small one survives from Nokia's page.
 
 `ngfxe skin cutout` makes each picture by its manifest's recipe (`cutout`): by default the white ground made transparent
 (tolerance 8), a 3-pixel edge freed of it and, on a front, the display's glass cut through. A README names any other

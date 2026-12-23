@@ -7866,6 +7866,19 @@ files:
     date_read: "2026-12-10"
     terms: "none recorded"
     made_by_ngfxe: "a WebP display copy at its original's size, nothing else"
+  - path: "skins/nhl-10/champagne-front.webp"
+    sha256: "691113a3453d6976d05ed891fdd7f3fa12744798b384e254ce92cf0f5b8d1e1c"
+    bytes: 1373284
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: "Nokia press image, 2003. Changed: reduced to half its size, white ground removed and screen opened."
+    source_url: "https://phonedb.net/index.php?m=gallery&id=1100&c=nokia_6600_front"
+    archive_url: null
+    date_read: null
+    terms: >-
+      Press Use Only Copyright © Nokia, 2003. These pictures are intended for press use only. The pictures must not be
+      altered in any way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 998x1818 pixels"
   - path: "skins/nhl-4jx/green-front.webp"
     sha256: "a6ed614c3c3b515288aab226abd633a9e0a8cc879c613186dac051a335c515cd"
     bytes: 410792
