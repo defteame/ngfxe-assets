@@ -11,6 +11,7 @@ rules:
 
 extends:
   - "7f3723293286a460a8625ec0a1bfb221038a56d7d85158ca6fe33ba1106da991"
+  - "4153a38027e37288bd61bbf565cc385953b96e8b45f0f8b8cf5e3611a8599352"
 
 pieces:
   - id: "monkeys-spinning-monkeys"
@@ -268,6 +269,10 @@ items:
         channels: 1
         samples: 2001188
         sha256: "c86b2adb03531b02b456d5407bad8f6038ffc242aec06926d5a43c9d83eed821"
+      - rate: 16000
+        channels: 2
+        samples: 2001188
+        sha256: "ea06e4e17e77df200542a26f39fd6f777c69b69ac4541a3f9e220a08596c76b1"
     frames: []
   - id: "radio/sneaky-snitch"
     piece: "sneaky-snitch"
@@ -318,6 +323,10 @@ items:
         channels: 1
         samples: 1426077
         sha256: "76f90217720fe75cb39947668db2df90ae104a7a051455d8f285d917e8412c66"
+      - rate: 16000
+        channels: 2
+        samples: 1426077
+        sha256: "a9b1624e3fcf92edfa632f181672bcc1b63310d9a871fa90cef1b59b5cb10673"
     frames: []
   - id: "radio/test-tones"
     piece: "test-tones"
