@@ -8010,19 +8010,6 @@ files:
       Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
       way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 2355x1539 pixels"
-  - path: "skins/ra-2/silver-keyboard-open.webp"
-    sha256: "e8247944272f09a363bb99c6027c893ce11f503996dce371a05d99a2147ed395"
-    bytes: 1212928
-    kind: "skin picture"
-    rights_holder: "Nokia"
-    credit: "Nokia press image, 2004. Changed: its keyboard alone, straightened to lie flat, the rest removed."
-    source_url: "http://nds2.photos.nokia.com/press/photo/phones/zip/9500_open_hires.zip"
-    archive_url: "http://web.archive.org/web/20060425211229id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/9500_open_hires.zip"
-    date_read: null
-    terms: >-
-      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
-      way.
-    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-12/graphite-front.webp"
     sha256: "03e8f8944a9c84b729fe99c0a603d52efe5a84f6ef498e34c280a8163c9b12d3"
     bytes: 999426
