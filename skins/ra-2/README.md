@@ -75,5 +75,6 @@ All 22 keys that the closed phone has are placed, every outline pinned.
 
 ## Opening and closing
 
-The silver foot below the closed keypad opens the phone, and the lid's edge above the open display closes it \[S\]. Both
-are clear of every key.
+The lid is taken where a hand lifts it: closed, by the cover's metal at the right of the keypad, across from its hinge;
+open, by the lid's edge above the display \[S\]. Each outline follows the case's own edge \[C\] and is clear of every
+key. The dark panel at the closed phone's foot is no part of it.
