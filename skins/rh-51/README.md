@@ -32,4 +32,8 @@ and the five-way cap are pinned.
   edge where the directions begin, at radius 27.66 pixels \[D\].
   The four directions take a press out to radius 52 pixels (6.08 mm), giving a finger 4 pixels (0.47 mm)
   of extra reach on the dark surround. The nearest other target, C, is still over 8 pixels away \[D\].
-- The top power key is seen edge on. Its press area on the front rim is an estimate \[S\].
+- The top power key is seen edge on, left of the middle. Its middle, 154 pixels from the picture's left, is the power
+  switch's on Nokia's drawing of the board (*RH-51 schematics*, 5.0, p. 10), 11.6 mm from the phone's middle \[C\].
+  Nokia's photo of the opened back cover (*7610 service manual, level 1 and 2*, version 1.0, p. 13) has the key's
+  opening at the same place, 5.3 mm long \[C\]. The press area on the rim is 50 pixels long, 1 to 2 more than the
+  opening at each end \[D\].
