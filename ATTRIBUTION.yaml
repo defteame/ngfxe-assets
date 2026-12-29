@@ -6975,7 +6975,9 @@ files:
     archive_url: >-
       https://web.archive.org/web/20051028140433id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/7710_01.zip
     date_read: "2026-10-09"
-    terms: "none recorded"
+    terms: >-
+      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
+      way.
     made_by_ngfxe: "resized to a WebP display copy of 1200 × 799, from 4070 × 2710; nothing else"
   - path: "product-catalog/dct4/810-tfe4r/lead.webp"
     sha256: "89100a7118f95015a38223e3f8866713189a4b6352d2ea6db1dd5d3c6f6ac4a6"
@@ -8236,6 +8238,24 @@ files:
     date_read: null
     terms: "Creative Commons Attribution-ShareAlike 4.0: https://creativecommons.org/licenses/by-sa/4.0/"
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 957x2048 pixels"
+  - path: "skins/rm-12/silver-front.webp"
+    sha256: "f2615689afc0a4b4dbdeea42e790521f75db25ca9c343ca514d1306f90b94ee2"
+    bytes: 2141158
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: >-
+      Nokia press image, 2004. Changed: the colours turned from CMYK to sRGB, reduced to half its size, white ground
+      removed, screen opened, with black glass beside the display.
+    source_url: "http://nds2.photos.nokia.com/press/photo/phones/zip/7710_01.zip"
+    archive_url: >-
+      http://web.archive.org/web/20051028140433id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/7710_01.zip
+    date_read: null
+    terms: >-
+      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
+      way.
+    made_by_ngfxe: >-
+      cut out of its background into a lossless WebP with alpha, reduced to 2035x1355 pixels, the frame's shade laid on
+      the screen's glass
   - path: "skins/rm-30/graphite-front-keypad-lit.webp"
     sha256: "6a1624df1ff0ed6ca831b243297d9dd1f33a1df9cf2540fb78cf977a2f28fe3c"
     bytes: 268836
