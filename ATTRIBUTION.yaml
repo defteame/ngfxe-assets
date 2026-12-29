@@ -7448,7 +7448,9 @@ files:
     source_url: "https://web.archive.org/web/20060425211406/http://nds2.photos.nokia.com:80/press/photo/phones/zip/9500_front_hires.zip"
     archive_url: "https://web.archive.org/web/20060425211406id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/9500_front_hires.zip"
     date_read: "2026-10-09"
-    terms: "none recorded"
+    terms: >-
+      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
+      way.
     made_by_ngfxe: "resized to a WebP display copy of 539 × 1200, from 1788 × 3984; nothing else"
   - path: "product-catalog/dct4/d211-dte1/angled.webp"
     sha256: "94c985962708084919b291bf9c67160cfb766468cce4db8f2b52bbccc9f13c69"
@@ -7977,6 +7979,47 @@ files:
     terms: >-
       Press Use Only. Copyright © Nokia, 2004. These pictures are intended for press use only. The pictures must not be
       altered in any way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
+  - path: "skins/ra-2/silver-front-closed.webp"
+    sha256: "9be3cdaacf018fbc4f96a52dc4e77241fd0f757bcb783229e438921ba1c9b201"
+    bytes: 1007534
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: "Nokia press image, 2004. Changed: reduced to half its size, white ground removed and screen opened."
+    source_url: "http://nds2.photos.nokia.com/press/photo/phones/zip/9500_front_hires.zip"
+    archive_url: "http://web.archive.org/web/20060425211406id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/9500_front_hires.zip"
+    date_read: null
+    terms: >-
+      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
+      way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 894x1992 pixels"
+  - path: "skins/ra-2/silver-front-open.webp"
+    sha256: "5bfacd66a66e34c7c85cf519ce73ecccfd0e401d0e339c123b4fc99e804d51eb"
+    bytes: 2264296
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: >-
+      Nokia press image, 2004. Changed: reduced to two thirds of its size, white ground and shadow removed and screen
+      opened.
+    source_url: "http://nds2.photos.nokia.com/press/photo/phones/zip/9500_open_hires.zip"
+    archive_url: "http://web.archive.org/web/20060425211229id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/9500_open_hires.zip"
+    date_read: null
+    terms: >-
+      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
+      way.
+    made_by_ngfxe: "cut out of its background into a lossless WebP with alpha, reduced to 2355x1539 pixels"
+  - path: "skins/ra-2/silver-keyboard-open.webp"
+    sha256: "e8247944272f09a363bb99c6027c893ce11f503996dce371a05d99a2147ed395"
+    bytes: 1212928
+    kind: "skin picture"
+    rights_holder: "Nokia"
+    credit: "Nokia press image, 2004. Changed: its keyboard alone, straightened to lie flat, the rest removed."
+    source_url: "http://nds2.photos.nokia.com/press/photo/phones/zip/9500_open_hires.zip"
+    archive_url: "http://web.archive.org/web/20060425211229id_/http://nds2.photos.nokia.com:80/press/photo/phones/zip/9500_open_hires.zip"
+    date_read: null
+    terms: >-
+      Copyright © Nokia, 2004. These pictures are intended for media use only. The pictures must not be altered in any
+      way.
     made_by_ngfxe: "cut out of its background into a lossless WebP with alpha"
   - path: "skins/rh-12/graphite-front.webp"
     sha256: "03e8f8944a9c84b729fe99c0a603d52efe5a84f6ef498e34c280a8163c9b12d3"
