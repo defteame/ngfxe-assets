@@ -42,7 +42,11 @@ are not alike, so no key mirrors another.
   and meet along lines from its corners \[S\].
 - **The top edge** \[S\], left to right: call, end, voice. The service manual's photos show the three symbols in that
   order on the two pieces that stand out of the rim (*RM-12 Disassembly Instructions*, issue 1, p. 5 and 6). Call and
-  end share the longer piece, halved here. Each target runs along the rim, 13 pixels out over the ground and 20 in over
-  the phone.
-- **The power key** \[S\] is on the right side, flush with it, and no straight front shows it. The service manual's
-  photo of that side (p. 4) puts it beside the back key, within about 3 mm. Its target is as wide as those on the top.
+  end share the longer piece, halved here. Both pieces stand out of the back's outline in the user's guide (English, p.
+  13), at these places within 9 pixels \[C\]. Each target runs along the rim, 13 pixels out over the ground and 20 in
+  over the phone.
+- **The power key** \[C\] is on the right side, flush with it, and no straight front shows it. Its middle, row 714, is
+  taken from three of Nokia's pictures, by the places of the front's keys in the first two: the guide's drawing of that
+  side (p. 13) gives row 718 to 731, the service manual's photo of it (p. 4) 700 to 710, and the board's drawing, by the
+  switch (*7710 schematics*, 4.0, p. 15), about 691. It is thus beside the lower application key, within about 1.5 mm.
+  Its target is as long as the drawn key, 110 pixels, and as wide as those on the top.
